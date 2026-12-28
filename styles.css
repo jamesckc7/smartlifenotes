@@ -396,9 +396,12 @@ body {
 }
 
 .reader-body h2 { font-size: 20px; font-weight: 600; margin: 28px 0 10px; color: #ffffff; }
+.reader-body h3 { font-size: 16px; font-weight: 600; margin: 20px 0 8px; color: #ffffff; }
 .reader-body p { margin-bottom: 14px; color: #d1d5db; font-size: 16px; }
 .reader-body ul { margin: 10px 0 20px 20px; }
 .reader-body li { margin-bottom: 8px; color: #d1d5db; }
+.reader-body a { color: #60a5fa; text-decoration: underline; text-underline-offset: 3px; }
+.reader-body a:hover { color: #ffffff; }
 
 .visual-figure {
   margin: 22px 0 28px;
@@ -470,5 +473,23 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 12px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
 }
