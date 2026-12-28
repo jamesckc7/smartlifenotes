@@ -2,6 +2,73 @@
   {
     "category": "Finance & Taxes",
     "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #101 PLAYBOOK",
+      "steps": [
+        "Verify 40 km Closer",
+        "Pick Flat Meal Rate",
+        "Claim on Line 21900"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #101",
+      "specs": [
+        {
+          "label": "Distance Rule",
+          "val": "40+ km Closer"
+        },
+        {
+          "label": "Flat Meals",
+          "val": "$23/Meal ($69/d)"
+        },
+        {
+          "label": "Temp Lodging",
+          "val": "Up to 15 Days"
+        }
+      ]
+    },
+    "excerpt": "Relocating at least 40 kilometres closer to a new Canadian job lets you deduct U-Haul rentals, realtor fees, and $69 CAD/day flat-rate meals on Line 21900. Here's how Form T1-M works without getting tripped up by a CRA review.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "body": "You don't need to move across Canada to claim moving costs on Line 21900. Under CRA Form T1-M, your new home just has to be at least 40 kilometres closer to your new workplace, business, or full-time post-secondary program than your old place was. Measure using the shortest normal public route—like Google Maps driving distance—because straight-line 'as the crow flies' kilometres won't satisfy an auditor.",
+        "bullets": [
+          "Screenshot your Google Maps route distances from both your old and new addresses before moving.",
+          "Check that you earned income at the new work location, since deductions only offset income earned there.",
+          "Carry unused moving expenses forward to next year if you moved late in November or December."
+        ],
+        "heading": "How the 40-Kilometre Eligibility Rule Works"
+      },
+      {
+        "body": "You don't have to hoard Tim Hortons coffee receipts on a three-day drive from Calgary to Burnaby. The CRA simplified method lets you claim $23 CAD per meal, capped at $69 CAD per person per day (tax included), during travel and up to 15 days of temporary lodging. For your personal vehicle, multiply kilometres driven by your starting province's CRA cents-per-km rate—such as 59.5 cents/km from BC on the 2025 chart—without saving gas slips.",
+        "bullets": [
+          "Use the $69 CAD/day flat meal rate if your actual road food costs stay under that cap.",
+          "Mix and match methods: claim flat-rate meals while deducting actual U-Haul truck and fuel invoices.",
+          "Log your exact travel dates and temporary hotel or Airbnb folios so CRA reviewers see your timeline."
+        ],
+        "heading": "Simplified Meal and Vehicle Claims vs Receipts"
+      },
+      {
+        "body": "Beyond truck rentals and movers, Form T1-M covers hefty closing and lease-break costs that regularly add up to thousands of dollars. If you sold your old home to relocate for work, real estate commissions, legal fees, and mortgage discharge penalties qualify—and so do fees to break a residential lease. Even utility disconnect and hookup fees with BC Hydro, FortisBC, or Enbridge count toward your claim.",
+        "bullets": [
+          "Include realtor commissions, lawyer closing bills, and lease-cancellation penalties from your old residence.",
+          "Claim up to 15 days of temporary accommodation near your old or new home while waiting for possession.",
+          "Leave out home-staging costs, cleaning fees, and mail forwarding, as the CRA rejects those items."
+        ],
+        "heading": "Big-Ticket Housing and Utility Costs People Miss"
+      }
+    ],
+    "takeaway": "If a new job or business moves you at least 40 kilometres closer, log every kilometre, use the $69 CAD/day simplified meal rate, and keep Form T1-M receipts ready. One late-year move can still lower next spring's tax bill through carry-forward room.",
+    "title": "CRA Moving Expenses Deduction: The 40 km Rule and Form T1-M Claims",
+    "id": 101,
+    "slug": "cra-moving-expenses-deduction-the-40-km-rule-101",
+    "date": "2026-12-28",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
+    "category": "Finance & Taxes",
+    "diagram1": {
       "header": "FINANCE & TAXES | NOTE #1 PLAYBOOK",
       "steps": [
         "Audit CRA My Account",
