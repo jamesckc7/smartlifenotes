@@ -227,19 +227,27 @@ function renderList() {
     postGrid.innerHTML = "<p>No matching notes found. Try another keyword or category.</p>";
   } else {
     postGrid.innerHTML = pageItems
-      .map(
-        (post, idx) => `
+      .map((post, idx) => {
+        const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-canada.jpg";
+        const visual =
+          post.cardVisual === "svg"
+            ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildPrimaryDiagramSvg(post)}</div>`
+            : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
+        return `
       <a class="card" href="#/post/${post.slug}" style="animation-delay:${idx * 20}ms">
-        <div class="card-meta">
-          <span class="card-cat">${post.category}</span>
-          <span>${post.date} &bull; ${post.readTime}</span>
+        ${visual}
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-cat">${post.category}</span>
+            <span>${post.date} &bull; ${post.readTime}</span>
+          </div>
+          <h2>${post.title}</h2>
+          <p>${post.excerpt}</p>
+          <span class="card-link">Read note &rarr;</span>
         </div>
-        <h2>${post.title}</h2>
-        <p>${post.excerpt}</p>
-        <span class="card-link">Read note &rarr;</span>
       </a>
-    `
-      )
+    `;
+      })
       .join("");
   }
 
@@ -299,9 +307,10 @@ function renderReader(slug) {
     </figure>
   `;
 
-  const photo = CATEGORY_PHOTOS[post.category];
+  const photo = post.photoUrl || CATEGORY_PHOTOS[post.category];
+  const credit = post.photoCredit ? ` (${post.photoCredit})` : "";
   const photoFigure = photo
-    ? `<figure class="visual-figure"><img src="${photo}" alt="${post.title}" style="width:100%;max-height:360px;object-fit:cover;display:block;" /><figcaption>Visual Reference: ${post.category} — ${post.title}</figcaption></figure>`
+    ? `<figure class="visual-figure"><img src="${photo}" alt="${post.title}" referrerpolicy="no-referrer" style="width:100%;max-height:360px;object-fit:cover;display:block;" /><figcaption>Visual Reference: ${post.category} — ${post.title}${credit}</figcaption></figure>`
     : "";
 
   const sections = post.sections || [];
