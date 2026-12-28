@@ -142,7 +142,7 @@ function buildImpactChartSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v7");
+    const res = await fetch("data/posts.json?v=20261228v8");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -341,6 +341,13 @@ function renderReader(slug) {
   listView.classList.add("hidden");
   readerView.classList.remove("hidden");
   window.scrollTo({ top: 0, behavior: "smooth" });
+  if (typeof gtag === "function") {
+    gtag("event", "page_view", {
+      page_title: post.title,
+      page_location: window.location.href,
+      page_path: "/post/" + post.slug
+    });
+  }
 }
 
 function handleRoute() {
