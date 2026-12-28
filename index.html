@@ -1,69 +1,63 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en-CA">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SmartLifeNotes | smartlifenotes.com</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b0f17;
-      --card: #121826;
-      --border: #1f2937;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #38bdf8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: radial-gradient(circle at top, #172033 0%, var(--bg) 60%);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
-      padding: 24px;
-    }
-    main {
-      width: 100%;
-      max-width: 560px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 40px 32px;
-      text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      background: rgba(56, 189, 248, 0.08);
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 20px;
-    }
-    h1 {
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-    p {
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.7;
-    }
-  </style>
+  <title>SmartLifeNotes — Practical Canadian Life Hacks</title>
+  <meta name="description" content="Practical, field-tested Canadian life hacks covering winter survival, Costco & grocery savings, personal finance, home maintenance, and everyday living." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main>
-    <span class="badge">Coming Soon</span>
-    <h1>smartlifenotes.com</h1>
-    <p>網站正在建置與整理中，敬請期待。</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" id="brandHome">
+        <span class="brand-mark">SLN</span>
+        <span>
+          <strong>SmartLifeNotes</strong>
+          <small>Canadian Life Hacks &amp; Everyday Playbooks</small>
+        </span>
+      </a>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Search 100+ Canadian life hacks..." aria-label="Search articles" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="listView">
+      <div class="hero">
+        <span class="eyebrow">Canada-First Practical Guides</span>
+        <h1>Smarter everyday living across Canada.</h1>
+        <p>No-fluff hacks for Canadian winters, grocery &amp; Costco runs, TFSA/RRSP money moves, home efficiency, and daily routines.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="categories" id="categoryTabs"></div>
+        <div class="count-label" id="resultCount">Loading articles...</div>
+      </div>
+
+      <div class="post-grid" id="postGrid"></div>
+
+      <div class="pagination" id="pagination"></div>
+    </section>
+
+    <article id="readerView" class="reader hidden">
+      <button class="back-btn" id="backBtn">&larr; Back to all articles</button>
+      <div class="reader-meta" id="readerMeta"></div>
+      <h1 class="reader-title" id="readerTitle"></h1>
+      <p class="reader-excerpt" id="readerExcerpt"></p>
+      <div class="reader-body" id="readerBody"></div>
+      <nav class="reader-nav" id="readerNav"></nav>
+    </article>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 SmartLifeNotes &bull; smartlifenotes.com</span>
+      <span>Written in Canadian English</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
