@@ -39,7 +39,28 @@
     "date": "2026-12-27",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #1 PLAYBOOK",
+      "steps": [
+        "Find the Leaks Before You Seal Them",
+        "Install Shrink-Film Kits Without Wri",
+        "Layer Curtains and Cellular Shades S"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | STOP WINDOW HEAT LOSS THIS WINTER WITH",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-25 °C"
+        },
+        {
+          "label": "Key Cost / Limit",
+          "val": "$15,000"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -81,7 +102,28 @@
     "date": "2026-12-07",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #2 PLAYBOOK",
+      "steps": [
+        "Spotting the .97 Clearance Code and ",
+        "Decoding Manager Markdowns (.00 and ",
+        "Timing Your Purchase Without Overbuy"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | DECODING COSTCO CANADA .97 AND ASTERIS",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -123,7 +165,28 @@
     "date": "2026-11-17",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #3 PLAYBOOK",
+      "steps": [
+        "The Same-Year Re-Contribution Trap",
+        "Why CRA My Account Lags Behind Reali",
+        "Non-Residency Rules and Fixing an Ac"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | TFSA CONTRIBUTION ROOM TRAPS: HOW TO A",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "1%"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -165,7 +228,28 @@
     "date": "2026-10-28",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #4 PLAYBOOK",
+      "steps": [
+        "The 7°C Rubber Threshold",
+        "Why Winter Tread Beats All-Wheel Dri",
+        "Smart Mounting, Storage, and Insuran"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WHY ALL-SEASON TIRES FAIL BELOW 7°C: T",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "7°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "5%"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -207,7 +291,28 @@
     "date": "2026-10-08",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #5 PLAYBOOK",
+      "steps": [
+        "Why Cotton Fails and Merino Wins in ",
+        "Build a Three-Layer System Without B",
+        "Shop Smart and Extend the Life of Wo"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | LAYERING MERINO WOOL VS. COTTON: HOW T",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "100%"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -243,9 +348,30 @@
     "title": "How to Seal Exterior Door Drafts in Under an Hour",
     "id": 6,
     "date": "2026-12-26",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "photo"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #6 PLAYBOOK",
+      "steps": [
+        "Test the Seal with Daylight and Pape",
+        "Swap Out Cracked Weatherstripping an",
+        "Dial In the Threshold and Latch Plat"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO SEAL EXTERIOR DOOR DRAFTS IN UN",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$30"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -283,7 +409,28 @@
     "date": "2026-12-06",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #7 PLAYBOOK",
+      "steps": [
+        "Converting Warehouse Sizes to a 100g",
+        "Where Bulk Maths Wins vs. Where It L",
+        "Factoring Waste Into Your Real Unit "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | UNIT PRICE MATH PER 100G: HOW TO SPOT ",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "30%"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -321,7 +468,28 @@
     "date": "2026-11-16",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #8 PLAYBOOK",
+      "steps": [
+        "Step 1: Never Leave an Employer Matc",
+        "Step 2: Compare Your Marginal Tax Ra",
+        "Step 3: Reinvest the RRSP Refund to "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | RRSP VS. TFSA: A PRACTICAL ORDER OF OP",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$55,000,"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "50%"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -345,7 +513,7 @@
       {
         "body": "Driving away with your extension cord still plugged into the wall is a classic winter mistake that can snap your bumper plug clean off. A few smart routing habits eliminate pinched wires and forgotten cords before your morning coffee even cools.",
         "bullets": [
-          "Loop a slack section of the orange or blue cord around your driver-side mirror so you see it immediately before shifting into reverse.",
+          "Loop a slack section of the 14-gauge Arctic blue cord around your driver-side mirror so you see it immediately before shifting into reverse.",
           "Route the block heater lead cleanly beside the front grille instead of pinching it inside the metal hood latch.",
           "Consider a magnetic breakaway plug adapter if your household shares a tight garage apron or dark laneway."
         ],
@@ -359,7 +527,28 @@
     "date": "2026-10-27",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #9 PLAYBOOK",
+      "steps": [
+        "The Three-Hour Warm-Up Window",
+        "Pick Cold-Rated Timers and Cords",
+        "Cord Routing Without Bumper Mishaps"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BLOCK HEATER TIMER HACKS THAT SAVE ELE",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-30°C"
+        },
+        {
+          "label": "Key Cost / Limit",
+          "val": "$35"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -391,13 +580,34 @@
       }
     ],
     "slug": "vitamin-d-and-sad-light-therapy-routines",
-    "takeaway": "Pairing a consistent 20-minute morning light therapy session with physician-approved vitamin D and a brief midday walk helps stabilize winter energy and sleep across dark Canadian months.",
+    "takeaway": "Pairing a consistent 20-to-30-minute morning light therapy session with physician-approved vitamin D and a brief midday walk helps stabilize winter energy and sleep across dark Canadian months.",
     "title": "Vitamin D and SAD Light Therapy Routines for Dark Canadian Winters",
     "id": 10,
     "date": "2026-10-07",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "photo"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #10 PLAYBOOK",
+      "steps": [
+        "Anchor Your Morning With a 10,000-Lu",
+        "Keep Vitamin D Consistent With Simpl",
+        "Combine Midday Daylight With Evening"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | VITAMIN D AND SAD LIGHT THERAPY ROUTIN",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "30 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -439,7 +649,28 @@
     "date": "2026-12-25",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #11 PLAYBOOK",
+      "steps": [
+        "Use Gentle Setbacks Instead of Deep ",
+        "Match Schedules to Your Real Weekly ",
+        "Check Sensor Placement and Time-of-U"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SMART THERMOSTAT SCHEDULING FOR REAL C",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "14 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -481,7 +712,28 @@
     "date": "2026-12-05",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #12 PLAYBOOK",
+      "steps": [
+        "True Kirkland Signature Winners Wort",
+        "Common Skips and Situational Purchas",
+        "Smart Buying Habits for House-Brand "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | KIRKLAND SIGNATURE WINNERS VS. SKIPS F",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -523,7 +775,28 @@
     "date": "2026-11-15",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #13 PLAYBOOK",
+      "steps": [
+        "Open the Account Early to Start Your",
+        "Stacking Your FHSA, Home Buyers' Pla",
+        "Closing-Day Timing Rules and Your Ba"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | FHSA FIRST-HOME STACKING: HOW TO COMBI",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$8,000"
+        },
+        {
+          "label": "Time Window",
+          "val": "15 years"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -542,7 +815,7 @@
       {
         "body": "Mix two parts 70%+ isopropyl alcohol with one part water (plus two drops of dish soap) in a trigger spray bottle. It melts frost on contact down to -25°C so a soft rubber squeegee clears the glass without scratching.",
         "bullets": [
-          "Mix two parts 70% isopropyl alcohol with one part cold water in a trigger bottle to melt frost rapidly without refreezing.",
+          "Mix two parts 70%+ isopropyl alcohol with one part water (plus two drops of dish soap) in a trigger spray bottle.",
           "Use a dedicated polycarbonate or brass-edge ice scraper rather than metal shovels, spatulas, or plastic loyalty cards.",
           "Wait until ice softens around the wiper park zone before pulling wiper arms free so you do not tear the blades."
         ],
@@ -565,7 +838,32 @@
     "date": "2026-10-26",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #14 PLAYBOOK",
+      "steps": [
+        "How Thermal Shock Cracks Auto Glass",
+        "Rapid Frost Clearing Without Scratch",
+        "Overnight Tricks to Prevent Thick Ic"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO DE-ICE A FROZEN WINDSHIELD FAST",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-20°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "70%"
+        },
+        {
+          "label": "Time Window",
+          "val": "30 to 60 seconds"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -607,7 +905,28 @@
     "date": "2026-10-06",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #15 PLAYBOOK",
+      "steps": [
+        "Know When a Seasonal Pass Pays for I",
+        "Master Booking Windows and Off-Peak ",
+        "Look Beyond Flagship Gates for Quiet"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | PROVINCIAL PARK PASS HACKS: SAVE MONEY",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$12 to $22"
+        },
+        {
+          "label": "Time Window",
+          "val": "5 days"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -646,9 +965,30 @@
     "title": "The Furnace Filter Mistake That Trips Your Heat in a -25°C Cold Snap",
     "id": 16,
     "date": "2026-12-24",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #16 PLAYBOOK",
+      "steps": [
+        "Choose the Right MERV Rating for You",
+        "Time Your Replacements Around Peak H",
+        "Never Run the Furnace Filterless"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE FURNACE FILTER MISTAKE THAT TRIPS ",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "30 days"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -689,11 +1029,32 @@
     "date": "2026-12-04",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #17 PLAYBOOK",
+      "steps": [
+        "Prepping and Portioning Before Freez",
+        "Flat-Packing for Speed and Freezer S",
+        "Labelling and Rotating Your Stash"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | FREEZING BULK MEATS PROPERLY WITHOUT L",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-18°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Bank promo rates love advertising juicy 120-day yields that quietly collapse to 0.5%—or only apply to 'new deposits.' Run the blended math before moving your emergency fund.",
+    "excerpt": "Promo rates advertising 4.5% for 120 days drop to 0.5% afterward—and often apply only to 'new deposits.' Run the full-year math before moving your cash.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -725,12 +1086,37 @@
     ],
     "slug": "high-interest-savings-promos-eq-wealthsimple",
     "takeaway": "Anchor your emergency fund in a strong everyday rate with direct-deposit perks, and only chase promotional offers when the after-tax gain justifies the transfer effort.",
-    "title": "Chasing 5% HISA Teaser Rates in Canada? Here's the Fine-Print Catch",
+    "title": "Chasing Teaser HISA Rates in Canada? Run the Blended Math First",
     "id": 18,
     "date": "2026-11-14",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #18 PLAYBOOK",
+      "steps": [
+        "Spotting the Catch in 120-Day Promot",
+        "Everyday High-Interest Platforms Lik",
+        "Don't Forget Taxes on Interest and Y"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CHASING TEASER HISA RATES IN CANADA? R",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$2,000"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "5%"
+        },
+        {
+          "label": "Time Window",
+          "val": "120 days"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -771,7 +1157,28 @@
     "date": "2026-10-25",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #19 PLAYBOOK",
+      "steps": [
+        "What Cold Cranking Amps Really Mean",
+        "Load Testing and Terminal Maintenanc",
+        "Smart Upgrades for Short City Commut"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WHY YOU SHOULD LOAD-TEST YOUR CAR BATT",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-30°C"
+        },
+        {
+          "label": "Time Window",
+          "val": "30 seconds"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -810,9 +1217,30 @@
     "title": "Library Digital Perks: Libby, Kanopy, and Free Museum Passes Worth Hundreds",
     "id": 20,
     "date": "2026-10-05",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #20 PLAYBOOK",
+      "steps": [
+        "Replace Paid Reading Apps With Libby",
+        "Stream Documentaries and Learn Skill",
+        "Book Free Museum, Gallery, and Attra"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | LIBRARY DIGITAL PERKS: LIBBY, KANOPY, ",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$100"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -854,7 +1282,32 @@
     "date": "2026-12-23",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #21 PLAYBOOK",
+      "steps": [
+        "Follow the Outdoor Temperature Rule",
+        "Use Exhaust Fans and HRV Controls Wi",
+        "Maintain Your Humidifier Before Bact"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BALANCING INDOOR HUMIDITY IN WINTER WI",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "0°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "35%"
+        },
+        {
+          "label": "Time Window",
+          "val": "20 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -896,7 +1349,28 @@
     "date": "2026-12-03",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #22 PLAYBOOK",
+      "steps": [
+        "Buying Only What Has a Weekly Plan",
+        "Smart Storage That Extends Fridge Li",
+        "Rescuing Surplus Produce Before It T"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | AVOIDING BULK PRODUCE WASTE AFTER A CO",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -938,7 +1412,28 @@
     "date": "2026-11-13",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #23 PLAYBOOK",
+      "steps": [
+        "Know How Your Store Codes—Especially",
+        "Run the Break-Even Math on Annual Fe",
+        "Stretch Your Multiplier Ethically at"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CREDIT CARD GROCERY MULTIPLIERS: HOW C",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$120"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "1%"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -980,7 +1475,28 @@
     "date": "2026-10-24",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #24 PLAYBOOK",
+      "steps": [
+        "Creeping Oil Sprays vs Rubberized Co",
+        "Timing Your Mid-Winter Underbody Was",
+        "Spring Inspection and Chip Touch-Ups"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | UNDERCARRIAGE RUST PROOFING: PROTECTIN",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-5°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -1017,12 +1533,33 @@
     ],
     "slug": "decluttering-with-the-90-90-rule-canada",
     "takeaway": "Pairing the 90/90 rule with a realistic seasonal check clears idle clutter quickly while protecting the four-season gear Canadians genuinely need.",
-    "title": "The 90/90 Decluttering Rule—Adapted So You Don't Toss $400 Winter Gear",
+    "title": "The 90/90 Decluttering Rule—Adapted for Canadian Four-Season Gear",
     "id": 25,
     "date": "2026-10-04",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "photo"
+    "cardVisual": "photo",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #25 PLAYBOOK",
+      "steps": [
+        "How the 90/90 Rule Breaks Decision F",
+        "Adapt the Rule for Four-Season Canad",
+        "Use a Quarantine Box to Finish Witho"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE 90/90 DECLUTTERING RULE—ADAPTED FO",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "90 days"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -1064,7 +1601,28 @@
     "date": "2026-12-22",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #26 PLAYBOOK",
+      "steps": [
+        "Disconnect Outdoor Lines and Insulat",
+        "Keep Warm Air Circulating During Ext",
+        "Know Your Main Shut-Off Before Troub"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO PROTECT YOUR PIPES BEFORE AN AR",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-30 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -1106,7 +1664,28 @@
     "date": "2026-12-02",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #27 PLAYBOOK",
+      "steps": [
+        "Riding Canadian Holiday Loss-Leader ",
+        "Timing Weather Resets and January Pa",
+        "Syncing Your Cart With Harvest Windo"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SEASONAL MARKDOWN CYCLES ACROSS CANADI",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -1148,7 +1727,32 @@
     "date": "2026-11-12",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #28 PLAYBOOK",
+      "steps": [
+        "The Hidden Cost of Minimum-Balance F",
+        "Building a Two-Layer Digital Chequin",
+        "How to Keep Branch Access Without Pa"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NO-FEE CANADIAN CHEQUING SETUPS: DITCH",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$16 to $30"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "0%"
+        },
+        {
+          "label": "Time Window",
+          "val": "0 month"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -1190,7 +1794,28 @@
     "date": "2026-10-23",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #29 PLAYBOOK",
+      "steps": [
+        "Why Silicone Outperforms Natural Rub",
+        "Stopping Premature Tears on Frozen M",
+        "Pairing Blades With True Winter Flui"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WHY UPGRADING TO SILICONE BEAM WIPERS ",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-10°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -1232,7 +1857,28 @@
     "date": "2026-10-03",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #30 PLAYBOOK",
+      "steps": [
+        "Minutes 1–15: Clear Entryways and Hi",
+        "Minutes 16–30: Fridge Sweep and Mini",
+        "Minutes 31–45: Sync Your Calendar an"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE 45-MINUTE SUNDAY RESET THAT SAVES ",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "15 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -1268,9 +1914,30 @@
     "title": "Why Roof Ice Dams Form and How to Stop Them Safely",
     "id": 31,
     "date": "2026-12-21",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #31 PLAYBOOK",
+      "steps": [
+        "Understand the Freeze-Thaw Melt Cycl",
+        "Clear Snow Safely From the Ground",
+        "Skip Rock Salt and Fix the Root Caus"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WHY ROOF ICE DAMS FORM AND HOW TO STOP",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Winter & Home"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -1308,7 +1975,28 @@
     "date": "2026-12-01",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #32 PLAYBOOK",
+      "steps": [
+        "How to Score Reliable Savings With F",
+        "Navigating Too Good To Go Surprise B",
+        "Keeping Rescue Apps Focused on Real "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | FLASHFOOD AND TOO GOOD TO GO CANADA: T",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$5"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "50%"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -1346,7 +2034,28 @@
     "date": "2026-11-11",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #33 PLAYBOOK",
+      "steps": [
+        "Spot CRA Review Letters Before the 3",
+        "Create a Six-Year Digital Paper Trai",
+        "Prevent Matching Errors Before You H"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CRA MY ACCOUNT AUDIT-PROOFING: SIMPLE ",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Finance & Taxes"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -1358,7 +2067,8 @@
         "bullets": [
           "Pack a collapsible aluminum snow shovel, folding traction boards, and a small sealed bag of coarse grit or non-clumping cat litter.",
           "Carry rechargeable LED road pucks or reflective triangles so snowplows and transports spot your vehicle early in whiteouts.",
-          "Stow a bright headlamp loaded with cold-tolerant lithium AA or AAA batteries so both hands stay free when digging out."
+          "Stow a bright headlamp loaded with cold-tolerant lithium AA or AAA batteries so both hands stay free when digging out.",
+          "Keep heavy-gauge booster cables or a charged lithium jump pack inside the cabin or trunk."
         ],
         "heading": "Traction, Digging, and Visibility Gear"
       },
@@ -1370,7 +2080,7 @@
       {
         "body": "If stranded in a blizzard, clear all snow away from the exhaust tailpipe before starting the car, crack a downwind window 1 cm for fresh air, and cycle the engine for 10 minutes per hour to conserve fuel while keeping the cabin livable.",
         "bullets": [
-          "Step out to clear snow around your exhaust tailpipe every 20 minutes before running the engine for short 10-minute warm-up cycles.",
+          "Step out to clear snow around your exhaust tailpipe before each 10-minute hourly warm-up cycle.",
           "Crack a downwind window slightly whenever the engine is idling to maintain fresh cross-ventilation inside the cabin.",
           "Audit your emergency tote every November alongside your winter tire changeover to replace expired snacks and check flashlight batteries."
         ],
@@ -1384,7 +2094,28 @@
     "date": "2026-10-22",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #34 PLAYBOOK",
+      "steps": [
+        "Traction, Digging, and Visibility Ge",
+        "Warmth, Calories, and Reliable Backu",
+        "Exhaust Safety While Waiting for Hel"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE ESSENTIAL CANADIAN WINTER TRUNK KI",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "10 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -1420,9 +2151,30 @@
     "title": "Digital Receipt Organization: Be Warranty- and CRA-Ready in Minutes a Week",
     "id": 35,
     "date": "2026-10-02",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #35 PLAYBOOK",
+      "steps": [
+        "Capture Thermal Receipts Before They",
+        "Use a Searchable Naming System and F",
+        "Stay Ready for Warranties and CRA Si"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | DIGITAL RECEIPT ORGANIZATION: BE WARRA",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -1464,7 +2216,28 @@
     "date": "2026-12-20",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #36 PLAYBOOK",
+      "steps": [
+        "Air-Seal Before Adding More Insulati",
+        "Check Your R-Value Against Canadian ",
+        "Balance Intake and Exhaust Ventilati"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | ATTIC HEAT LOSS: THE HIDDEN CULPRIT BE",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Winter & Home"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -1506,7 +2279,28 @@
     "date": "2026-11-30",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #37 PLAYBOOK",
+      "steps": [
+        "Knowing Canadian Store Rules Before ",
+        "Checkout Etiquette That Keeps Lines ",
+        "Integrating Price-Matching Into a Tw"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | PRICE-MATCHING GROCERY FLYERS IN CANAD",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -1548,7 +2342,28 @@
     "date": "2026-11-10",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #38 PLAYBOOK",
+      "steps": [
+        "Pool Family Receipts on the Lower-In",
+        "Use the Rolling 12-Month Window to C",
+        "Net Out Insurance Reimbursements and"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | MEDICAL EXPENSE TAX CREDITS IN CANADA:",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "3%"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -1590,7 +2405,28 @@
     "date": "2026-10-21",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #39 PLAYBOOK",
+      "steps": [
+        "Moisture, Pump Cooling, and Stranded",
+        "Smarter Fill-Ups Without Wasting CAD",
+        "Special Winter Notes for Diesel and "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WHY KEEPING YOUR FUEL TANK ABOVE HALF ",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "60 seconds"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -1632,7 +2468,28 @@
     "date": "2026-10-01",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #40 PLAYBOOK",
+      "steps": [
+        "Why Packing Cubes Beat Checked-Bag F",
+        "Pack by Function and Colour-Code Sha",
+        "Turn Cubes Into an Unpack-Free Trave"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO MASTER TRAVEL PACKING CUBES AND",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -1671,9 +2528,30 @@
     "title": "Cut Phantom Power Waste All Winter With Smart Power Bars",
     "id": 41,
     "date": "2026-12-19",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #41 PLAYBOOK",
+      "steps": [
+        "Target the Biggest Standby Power Hog",
+        "Match the Bar Type to the Room",
+        "Build Simple End-of-Day Shutoff Habi"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CUT PHANTOM POWER WASTE ALL WINTER WIT",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "5%"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -1714,7 +2592,28 @@
     "date": "2026-11-29",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #42 PLAYBOOK",
+      "steps": [
+        "Setting Up Your Thursday Flyer Routi",
+        "Using Search and Watch Lists Instead",
+        "Turning Digital Clippings Into Check"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE 10-MINUTE FLIPP APP WORKFLOW FOR S",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -1755,7 +2654,28 @@
     "date": "2026-11-09",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #43 PLAYBOOK",
+      "steps": [
+        "Eligibility Rules and Securing Form ",
+        "Calculating Workspace Square Footage",
+        "Salaried Employees vs. Self-Employed"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOME-OFFICE TAX DEDUCTIONS IN CANADA: ",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "50%"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -1777,7 +2697,7 @@
           "Agitate gently along the carpet pile using a soft nylon interior brush, then rinse lightly with a damp plain-water cloth.",
           "Press dry bath towels firmly into the carpet and point a small household fan inside for an hour so damp backing never breeds musty odours."
         ],
-        "heading": "A $15 DIY Extraction Routine"
+        "heading": "The DIY 50/50 Vinegar Extraction Routine"
       },
       {
         "body": "Stopping wet slush from soaking past factory carpet mats saves hours of spring scrubbing and protects under-carpet wiring harnesses. Upgrading your floor protection is one of the highest-value accessories for any Canadian commuter.",
@@ -1796,7 +2716,28 @@
     "date": "2026-10-20",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #44 PLAYBOOK",
+      "steps": [
+        "Why Regular Carpet Soap Fails on Sal",
+        "The DIY 50/50 Vinegar Extraction Rou",
+        "Preventing Next Winter’s Salt Rings"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO REMOVE STUBBORN WHITE ROAD SALT",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Car & Commute"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -1835,9 +2776,30 @@
     "title": "NEXUS and Border Crossing Prep: The Checklist That Keeps Your Card Safe",
     "id": 45,
     "date": "2026-09-30",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #45 PLAYBOOK",
+      "steps": [
+        "Audit Your Trusted Traveller Profile",
+        "Declare Food, Gifts, and Totals With",
+        "Time the Crossing and Stage Document"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NEXUS AND BORDER CROSSING PREP: THE CH",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -1879,12 +2841,33 @@
     "date": "2026-12-18",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #46 PLAYBOOK",
+      "steps": [
+        "Stabilize Temperature and Airflow Fi",
+        "Keep Food Off Bare Concrete Floors",
+        "Separate Produce From Canned Goods"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO ORGANIZE AND MOISTURE-PROOF A C",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-25 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
     "excerpt": "At $7.99, a hot Costco Canada rotisserie chicken remains one of the best value proteins in the country. Breaking it down smartly turns a single bird into three distinct meals plus a pot of rich homemade broth.",
-    "readTime": "3 min read",
+    "readTime": "2 min read",
     "sections": [
       {
         "body": "Pulling meat off a rotisserie chicken while it is still warm takes five minutes and saves double the mess compared to carving cold meat straight from the fridge. Separate white breast meat from darker thigh and drumstick meat into two containers so each cut goes into the meal where it shines best. Keep all bones, skin scraps, and savoury pan juices instead of tossing them in the bin.",
@@ -1898,9 +2881,9 @@
       {
         "body": "Pre-cooked rotisserie meat cuts weeknight dinner prep down to assembly and reheating. Use tender breast meat for protein-packed wraps, hearty salads, or quick noodle bowls, while richer dark meat holds up beautifully in simmered soups, curries, and enchiladas. Stretching one bird alongside affordable staples like rice, frozen veg, and tortillas easily feeds a household across multiple evenings.",
         "bullets": [
-          "Toss warm shredded breast meat with BBQ sauce or pesto for 10-minute flatbreads and toasted sandwiches.",
-          "Simmer diced dark meat with canned black beans, salsa, and corn for fast skillet quesadillas or burrito bowls.",
-          "Freeze half of the shredded meat flat in a labelled bag right away if you will not finish it within three days."
+          "Meal 1: Shred breast meat for warm flatbread wraps, salads, or toasted club sandwiches.",
+          "Meal 2: Dice thigh and drumstick meat for quick weeknight rice bowls, stir-fries, or quesadillas.",
+          "Meal 3: Simmer remaining shredded meat with frozen vegetables and noodles into a fast chicken soup."
         ],
         "heading": "Three Fast Weeknight Meals From One Bird"
       },
@@ -1921,7 +2904,28 @@
     "date": "2026-11-28",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #47 PLAYBOOK",
+      "steps": [
+        "The Five-Minute Warm Breakdown Metho",
+        "Three Fast Weeknight Meals From One ",
+        "Turning Bones Into Two Litres of Ric"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO CANADA ROTISSERIE CHICKEN MEAL ",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$7"
+        },
+        {
+          "label": "Time Window",
+          "val": "15 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -1963,7 +2967,28 @@
     "date": "2026-11-08",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #48 PLAYBOOK",
+      "steps": [
+        "Build a Four-Bucket Pipeline That Ru",
+        "Tame Seasonal Canadian Expenses with",
+        "Sync Your Payday Transfers with Annu"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | AUTOMATIC PAYDAY SPLITS: BUILD A SELF-",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "5%"
+        },
+        {
+          "label": "Time Window",
+          "val": "12 months"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -1980,7 +3005,7 @@
         "heading": "Why Freezing Weather Cuts EV Range"
       },
       {
-        "body": "Always schedule cabin and battery pre-heating for 30 minutes before departure while still plugged into your home Level 2 charger—drawing shore power instead of battery capacity preserves up to 15% of winter range.",
+        "body": "Heating an entire frozen cabin takes several kilowatts of battery draw every hour. Rely on heated seats and the heated steering wheel first—they warm your body directly on roughly 100 to 200 watts while letting you keep cabin air at a modest 18°C.",
         "bullets": [
           "Rely on heated seats and the heated steering wheel first so you can set cabin climate comfortably around 18°C to 19°C.",
           "Engage Driver-Only or Eco climate mode during solo commutes so empty rear passenger vents do not waste energy.",
@@ -2005,7 +3030,28 @@
     "date": "2026-10-19",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #49 PLAYBOOK",
+      "steps": [
+        "Why Freezing Weather Cuts EV Range",
+        "Heat Your Seat, Not the Whole Cabin",
+        "Fast-Charging and Tire Tactics in Su"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COLD-WEATHER EV RANGE TIPS FOR SURVIVI",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-20°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "25%"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -2047,7 +3093,28 @@
     "date": "2026-09-29",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #50 PLAYBOOK",
+      "steps": [
+        "Stop Buying Single-Use Tools for You",
+        "Set Clear Borrowing Etiquette From D",
+        "Launch a Simple Street Tool List Thi"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NEIGHBOURHOOD TOOL-SHARING: SAVE HUNDR",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "360 days"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -2089,7 +3156,28 @@
     "date": "2026-12-17",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #51 PLAYBOOK",
+      "steps": [
+        "Choose a Shovel Built for Leverage, ",
+        "Master the Push, Squat, and Pivot Te",
+        "Pace Your Effort During Heavy Storms"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SNOW SHOVELLING ERGONOMICS: HOW TO CLE",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "10 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -2131,11 +3219,32 @@
     "date": "2026-11-27",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #52 PLAYBOOK",
+      "steps": [
+        "Build a Storm-Ready Protein and Grai",
+        "Stock High-Value Flavour Builders an",
+        "Rotate Stock With a Simple Winter Au"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE CANADIAN WINTER PANTRY: BULK STAPL",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Paying $85/month to Rogers, Bell, or Telus for the exact same towers Koodo, Public Mobile, and Fizz use for $35? Here is how to port your number in 15 minutes without losing 2FA texts.",
+    "excerpt": "Paying $75–$85/month to major carriers when flanker brands like Koodo, Public Mobile, and Fizz run on the same towers for $35–$45? Here is how to port your number cleanly.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -2173,7 +3282,28 @@
     "date": "2026-11-07",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #53 PLAYBOOK",
+      "steps": [
+        "Compare Flanker Brands and Regional ",
+        "Break the Two-Year Hardware Cycle",
+        "Port Your Number Without Service Dis"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO CUT YOUR CANADIAN CELL PHONE BI",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$75–$85"
+        },
+        {
+          "label": "Time Window",
+          "val": "24 months"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -2215,7 +3345,28 @@
     "date": "2026-10-18",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #54 PLAYBOOK",
+      "steps": [
+        "What Changed With Federal Transit Cr",
+        "How CRA Rules Treat Employer Transit",
+        "Squeezing More Value From Daily Fare"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | MAKING SENSE OF TRANSIT PASSES, EMPLOY",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "10%"
+        },
+        {
+          "label": "Time Window",
+          "val": "30 days"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -2257,7 +3408,28 @@
     "date": "2026-09-28",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #55 PLAYBOOK",
+      "steps": [
+        "Stockpile Brown Matter Before the Fi",
+        "Site and Insulate Your Bin for Winte",
+        "Manage the Spring Thaw Without Odour"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WINTER BACKYARD COMPOSTING WITHOUT TUR",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -2293,9 +3465,30 @@
     "title": "Salt vs. Sand and Beet Juice: Smarter Ice Control for Canadian Driveways",
     "id": 56,
     "date": "2026-12-16",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #56 PLAYBOOK",
+      "steps": [
+        "Know Where Standard Rock Salt Fails",
+        "Use Sand and Grit for Instant Sub-Ze",
+        "Understand Liquid and Coated Beet-Ju"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SALT VS. SAND AND BEET JUICE: SMARTER ",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-10°C"
+        },
+        {
+          "label": "Time Window",
+          "val": "12 months"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -2333,7 +3526,28 @@
     "date": "2026-11-26",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #57 PLAYBOOK",
+      "steps": [
+        "Compare Ingredient Lists, Not Just P",
+        "Know Each Banner's Standout Private ",
+        "Stack Store Brands With Loyalty Poin"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | STORE-BRAND EQUIVALENTS IN CANADA: SMA",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$25 to $40"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "20%"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -2371,7 +3585,28 @@
     "date": "2026-11-06",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #58 PLAYBOOK",
+      "steps": [
+        "Prepare Before Your Promo Term Expir",
+        "Use the Loyalty Department Script Ef",
+        "Trigger Win-Back Offers or Switch Cl"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO NEGOTIATE YOUR CANADIAN INTERNE",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$30 to $50"
+        },
+        {
+          "label": "Time Window",
+          "val": "30 days"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -2409,7 +3644,28 @@
     "date": "2026-10-17",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #59 PLAYBOOK",
+      "steps": [
+        "Layering for Frosty Mornings and Mil",
+        "Daylight Shifts and Wet-Road Visibil",
+        "Two-Minute Post-Ride Salt and Grit C"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SHOULDER-SEASON BIKE COMMUTING: STAYIN",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "3 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -2445,9 +3701,30 @@
     "title": "Setting Up a Rain Barrel That Survives Canadian Weather",
     "id": 60,
     "date": "2026-09-27",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #60 PLAYBOOK",
+      "steps": [
+        "Build a Level Base and Connect the D",
+        "Keep Out Mosquitoes, Debris, and Ove",
+        "Winterize Before Temperatures Drop B"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SETTING UP A RAIN BARREL THAT SURVIVES",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "0°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -2489,7 +3766,28 @@
     "date": "2026-12-15",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #61 PLAYBOOK",
+      "steps": [
+        "Keep Your Exterior Discharge Line Fr",
+        "Test the Pit, Float Switch, and Chec",
+        "Prepare Backup Power for Winter Stor"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SUMP PUMP WINTER CHECKS: HOW TO PREVEN",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$20"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -2531,7 +3829,28 @@
     "date": "2026-11-25",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #62 PLAYBOOK",
+      "steps": [
+        "Protect Bulk Coffee From Oxygen, Lig",
+        "Keep Extra-Virgin Olive Oil Cool and",
+        "Track Your Household Pace Before Buy"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO STORE BULK COFFEE AND OLIVE OIL",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Costco & Groceries"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -2573,7 +3892,32 @@
     "date": "2026-11-05",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #63 PLAYBOOK",
+      "steps": [
+        "Understand How Multi-Line Discounts ",
+        "Verify That the Bundle Actually Beat",
+        "Audit Your Policies Ahead of Every R"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BUNDLING HOME AND AUTO INSURANCE IN CA",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$500 to $1,000"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "10%"
+        },
+        {
+          "label": "Time Window",
+          "val": "45 days"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -2615,7 +3959,28 @@
     "date": "2026-10-16",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #64 PLAYBOOK",
+      "steps": [
+        "Why Standard SD Cards Fail in Sub-Ze",
+        "Safe Hardwiring Without Draining You",
+        "Positioning and Cold-Start Checks"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HARDWIRING A DASHCAM AND PICKING COLD-",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-25 °C"
+        },
+        {
+          "label": "Time Window",
+          "val": "12 to 18 months"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -2657,7 +4022,28 @@
     "date": "2026-09-26",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #65 PLAYBOOK",
+      "steps": [
+        "Keep the Lid Shut and Prep Ingredien",
+        "Match Batch Size to Your Cooker Capa",
+        "Time Cooking Around Off-Peak Hydro R"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SLOW COOKER VS. OVEN: CUTTING WINTER H",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -2696,9 +4082,34 @@
     "title": "HRV vs. ERV Ventilation: Dialing In Your Winter Settings for Fresh Indoor Air",
     "id": 66,
     "date": "2026-12-14",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #66 PLAYBOOK",
+      "steps": [
+        "Understand Whether You Have an HRV o",
+        "Adjust Humidity Targets as Outdoor T",
+        "Clean Filters and Clear Outdoor Hood"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HRV VS. ERV VENTILATION: DIALING IN YO",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "0°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "35%"
+        },
+        {
+          "label": "Time Window",
+          "val": "20 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -2739,7 +4150,28 @@
     "date": "2026-11-24",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #67 PLAYBOOK",
+      "steps": [
+        "Pre-Slice Everything Before It Hits ",
+        "Double-Wrap to Stop Freezer Burn Col",
+        "Revive Frozen Pastries Like Fresh-Ba"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO BAKERY FREEZING HACKS: KEEP BAG",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "175 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -2780,7 +4212,28 @@
     "date": "2026-11-04",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #68 PLAYBOOK",
+      "steps": [
+        "Ditch Cards That Charge the 2.5% FX ",
+        "Always Decline Dynamic Currency Conv",
+        "Factor in Brokerage Fees and Canadia"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO AVOID FOREIGN EXCHANGE FEES WHE",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "5%"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -2821,7 +4274,28 @@
     "date": "2026-10-15",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #69 PLAYBOOK",
+      "steps": [
+        "Tire Pressure and Sidewall Choices T",
+        "Road-Scanning Habits for Thaw Season",
+        "What to Inspect After a Hard Impact"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SPRING POTHOLE SURVIVAL: PROTECTING YO",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "15 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -2831,7 +4305,7 @@
       {
         "body": "Salt stains need a mild acid to dissolve calcium chloride crystals. Spray a 1:1 mix of white vinegar and warm water onto the white crust, wait five minutes, agitate gently with a soft brush, and blot dry with a clean towel.",
         "bullets": [
-          "Mix equal parts white vinegar and cool water in a small bowl or spray bottle.",
+          "Mix equal parts white vinegar and warm water in a small bowl or spray bottle.",
           "Dab salt-stained suede or leather gently with a damp microfibre cloth and let it air-dry away from floor vents."
         ],
         "heading": "Neutralize White Winter Road Salt Rings"
@@ -2848,7 +4322,7 @@
       {
         "body": "For cooking grease, dust the fresh spot with cornstarch or baking soda for 20 minutes to draw out the oil. Brush the powder away, then massage liquid dish soap directly into the fibres before rinsing in warm water.",
         "bullets": [
-          "Sprinkle baking soda or cornstarch onto fresh grease spots and wait fifteen minutes to draw out liquid oil.",
+          "Sprinkle baking soda or cornstarch onto fresh grease spots and wait 20 minutes to draw out liquid oil.",
           "Brush off the powder and massage two drops of clear dish soap directly into the dry stain.",
           "Wash in the warmest water safe for the fabric label, then inspect before using the clothes dryer."
         ],
@@ -2860,9 +4334,30 @@
     "title": "The Everyday Chemistry of Removing Salt, Coffee, and Grease Stains",
     "id": 70,
     "date": "2026-09-25",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #70 PLAYBOOK",
+      "steps": [
+        "Neutralize White Winter Road Salt Ri",
+        "Lift Tannin-Based Coffee Spills Befo",
+        "Break Down Cooking Grease With Surfa"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE EVERYDAY CHEMISTRY OF REMOVING SAL",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "3%"
+        },
+        {
+          "label": "Time Window",
+          "val": "20 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -2904,7 +4399,28 @@
     "date": "2026-12-13",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #71 PLAYBOOK",
+      "steps": [
+        "Plan Safe Warmth and Hands-Free Ligh",
+        "Stock Water, No-Cook Food, and Emerg",
+        "Protect Communications, Medications,"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BUILDING A 72-HOUR WINTER BLACKOUT EME",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "4°C"
+        },
+        {
+          "label": "Key Cost / Limit",
+          "val": "$150 to $300"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -2946,7 +4462,28 @@
     "date": "2026-11-23",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #72 PLAYBOOK",
+      "steps": [
+        "Cut Prescription Dispensing Fees Dra",
+        "Save Hundreds on Prescription Glasse",
+        "Combine Kirkland OTC Staples with Me"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO OPTICAL AND PHARMACY SAVINGS EV",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$11 to $14"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -2988,7 +4525,28 @@
     "date": "2026-11-03",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #73 PLAYBOOK",
+      "steps": [
+        "Match Each App to the Right Kind of ",
+        "Protect Your Tracking So Cashback Ne",
+        "Stack Rewards Without Overspending"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | MAKING CANADIAN CASHBACK APPS WORK: RA",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$20"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -3030,7 +4588,28 @@
     "date": "2026-10-14",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #74 PLAYBOOK",
+      "steps": [
+        "Why the Three-Second Rule Breaks Dow",
+        "Reading Road Surface Clues Ahead of ",
+        "Managing Tailgaters and Merging Traf"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WINTER FOLLOWING DISTANCES: DEFENSIVE ",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "0 °C"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -3072,7 +4651,28 @@
     "date": "2026-09-24",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #75 PLAYBOOK",
+      "steps": [
+        "Re-Align Separated Teeth and Tighten",
+        "Free Jammed Tracks and Replace Missi",
+        "Patch Small Parka Tears and Restore "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO FIX STUCK ZIPPERS AND EXTEND TH",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -3114,7 +4714,28 @@
     "date": "2026-12-12",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #76 PLAYBOOK",
+      "steps": [
+        "Size Watt-Hours for Essential Winter",
+        "Protect Lithium Batteries From Sub-Z",
+        "Build a Practical Multi-Day Rechargi"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | PORTABLE POWER STATIONS FOR WINTER OUT",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "0°C"
+        },
+        {
+          "label": "Time Window",
+          "val": "35 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -3147,7 +4768,28 @@
     "date": "2026-11-22",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #77 PLAYBOOK",
+      "steps": [
+        "Calculate the Exact Break-Even Spend",
+        "Know What Counts—and How to Downgrad",
+        "Verify & Maintain"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO CANADA MEMBERSHIP MATH: WHEN TH",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$65"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "2%"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -3189,7 +4831,28 @@
     "date": "2026-11-02",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #78 PLAYBOOK",
+      "steps": [
+        "Track Down Every Recurring Charge Ac",
+        "Sort Essentials from Seasonal and Fo",
+        "Cancel Cleanly and Prevent Future Su"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE 30-MINUTE SUBSCRIPTION AUDIT: STOP",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "90 days"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -3231,7 +4894,28 @@
     "date": "2026-10-13",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #79 PLAYBOOK",
+      "steps": [
+        "The Idle Myth vs. Gentle Driving War",
+        "Smart Ways to Use Block Heaters and ",
+        "EV and Hybrid Cabin Pre-Conditioning"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO PRE-HEAT YOUR CABIN WITHOUT WAS",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-15 °C"
+        },
+        {
+          "label": "Time Window",
+          "val": "30 to 60 seconds"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -3273,7 +4957,28 @@
     "date": "2026-09-23",
     "photoUrl": "assets/hero-canada.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #80 PLAYBOOK",
+      "steps": [
+        "Understand Why Sub-Zero Cold Drops Y",
+        "Keep Your Device Warm Without Trappi",
+        "Charge Safely After Coming Indoors"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | PROTECTING YOUR PHONE BATTERY IN FREEZ",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-15°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -3309,9 +5014,30 @@
     "title": "Improving Indoor Air Quality When Your Home Is Sealed Tight for Winter",
     "id": 81,
     "date": "2026-12-11",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #81 PLAYBOOK",
+      "steps": [
+        "Upgrade Your Furnace Filter Without ",
+        "Vent Cooking Fumes and Shower Steam ",
+        "Add Targeted True HEPA Filtration Wh"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | IMPROVING INDOOR AIR QUALITY WHEN YOUR",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "60 to 90 days"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -3349,10 +5075,31 @@
     "date": "2026-11-21",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #82 PLAYBOOK",
+      "steps": [
+        "Target Early Morning and Late Evenin",
+        "Avoid Peak Weekend and Commute Bottl",
+        "Use Long Hoses and Smart Lane Prep t"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO GAS STATION TIMING: HOW TO SKIP",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "30 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
-    "category": "Finance & Taxes",
+    "category": "Car & Commute",
     "excerpt": "Buying a reliable used vehicle in Canada takes more than checking the odometer and kicking the tires. Protecting yourself from road-salt rust, hidden liens, and surprise safety costs keeps a smart used-car bargain from turning into a money pit.",
     "readTime": "3 min read",
     "sections": [
@@ -3387,7 +5134,28 @@
     "date": "2026-11-01",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #83 PLAYBOOK",
+      "steps": [
+        "Inspect for Canadian Winter Wear and",
+        "Verify History, Liens, and Provincia",
+        "Budget for a Pre-Purchase Inspection"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO BUY A RELIABLE USED CAR IN CANA",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$800 to $1,500"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -3425,7 +5193,28 @@
     "date": "2026-10-12",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #84 PLAYBOOK",
+      "steps": [
+        "Comparing Sticker Prices and Include",
+        "Appointment Wait Times During Season",
+        "When a Neighbourhood Shop Wins on Co"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO TIRE CENTRE VS. LOCAL GARAGES: ",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Car & Commute"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -3461,9 +5250,30 @@
     "title": "The Two-Tab Grocery List That Stops Double-Buying at Costco and No Frills",
     "id": 85,
     "date": "2026-09-22",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #85 PLAYBOOK",
+      "steps": [
+        "Group Items by Aisle Order and Meal ",
+        "Separate Weekly Fresh Runs From Mont",
+        "Track Unit Prices and Seasonal Swaps"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE TWO-TAB GROCERY LIST THAT STOPS DO",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$40 to $60"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -3474,7 +5284,7 @@
         "body": "Passive vertical peg racks let air circulate inside damp daily boots without consuming electricity, while active convection dryers push gentle warm air deep into soaked ski or snow-clearing liners. Excess heat damages waterproof membranes and melts glue, so gentle airflow always beats high wattage.",
         "bullets": [
           "Choose an inverted cedar or powder-coated metal boot rack for everyday commutes when boots only gather light snow or slush.",
-          "Use a fan-forced convection boot dryer—usually $35 to $40 at Costco Canada or Canadian Tire—that warms air around 37°C to 40°C to dry soaked boots overnight safely.",
+          "Use a fan-forced convection boot dryer that warms air around 37°C to 40°C to dry soaked boots overnight safely.",
           "Pull out removable felt liners and foam insoles every evening so moisture does not stay trapped between the liner and rubber shell."
         ],
         "heading": "Match the Drying Method to Your Household's Footwear"
@@ -3505,7 +5315,28 @@
     "date": "2026-12-10",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #86 PLAYBOOK",
+      "steps": [
+        "Match the Drying Method to Your Hous",
+        "Build a Salt-Proof Mudroom Landing Z",
+        "Keep Wet Boots Off Floor Vents and B"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | WINTER BOOT DRYING RACKS: KEEPING MUDR",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "37°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -3538,7 +5369,28 @@
     "date": "2026-11-20",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #87 PLAYBOOK",
+      "steps": [
+        "Treat Discounted Cards Like Cash for",
+        "Check Digital Delivery and Promo Exp",
+        "Verify & Maintain"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | COSTCO GIFT CARD DISCOUNTS: EASY 20% S",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$100"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "15%"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -3580,7 +5432,28 @@
     "date": "2026-10-31",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #88 PLAYBOOK",
+      "steps": [
+        "Know How Winter Tire Discounts Work ",
+        "Make Sure Your Tires Meet the Strict",
+        "Keep Proof Ready and Cut Seasonal Sw"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CLAIMING YOUR WINTER TIRE INSURANCE DI",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$100"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "2%"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -3622,7 +5495,28 @@
     "date": "2026-10-11",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #89 PLAYBOOK",
+      "steps": [
+        "Quick Clues Before You Buy a DIY Rec",
+        "Why Cabin Air Filters and Condensers",
+        "Knowing When to Book a Proper Leak T"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BEFORE THE JULY HEATWAVE: SMART CHECKS",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "30 °C"
+        },
+        {
+          "label": "Key Cost / Limit",
+          "val": "$25"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -3664,7 +5558,28 @@
     "date": "2026-09-21",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #90 PLAYBOOK",
+      "steps": [
+        "Protect the First Fifteen Minutes Fr",
+        "Use Light, Warmth, and Simple Prep t",
+        "Anchor the Routine With One Low-Fric"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO ACTUALLY WAKE UP AT 6:30 A.M. I",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -3703,9 +5618,30 @@
     "title": "Garage Insulation Upgrades: Stopping Drafts and Protecting Pipes Before Sub-Zero Weather",
     "id": 91,
     "date": "2026-12-09",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #91 PLAYBOOK",
+      "steps": [
+        "Air-Seal the Shared Wall and House D",
+        "Tighten Up the Overhead Garage Door",
+        "Guard Plumbing Lines and Bonus-Room "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | GARAGE INSULATION UPGRADES: STOPPING D",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-25°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -3746,7 +5682,28 @@
     "date": "2026-11-19",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #92 PLAYBOOK",
+      "steps": [
+        "Turn Rotisserie Bones and Scraps Int",
+        "Freeze Concentrated Bases Flat in Me",
+        "Build Fast Weeknight Dinners From On"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | BATCH SOUP BASES: TURN BULK GROCERIES ",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$7"
+        },
+        {
+          "label": "Time Window",
+          "val": "45 minutes"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -3787,7 +5744,28 @@
     "date": "2026-10-30",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #93 PLAYBOOK",
+      "steps": [
+        "Capture the Core 20% Federal Match E",
+        "Use Catch-Up Rules and Low-Income Bo",
+        "Pick a Flexible, Low-Fee Account Str"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO MAXIMIZE RESP GRANTS IN CANADA ",
+      "specs": [
+        {
+          "label": "Key Cost / Limit",
+          "val": "$2,500"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "20%"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -3828,7 +5806,28 @@
     "date": "2026-10-10",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #94 PLAYBOOK",
+      "steps": [
+        "How Roof Cargo Changes Highway Drag ",
+        "Mounting Position and Load Balance T",
+        "When to Take the Box Off Between Tri"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | ROOF BOX AERODYNAMICS: PACKING CARGO W",
+      "specs": [
+        {
+          "label": "Target Rate / Share",
+          "val": "10%"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
@@ -3867,9 +5866,30 @@
     "title": "How to Host a Low-Stress Potluck Neighbours Actually Enjoy",
     "id": 95,
     "date": "2026-09-20",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
+    "photoUrl": "",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #95 PLAYBOOK",
+      "steps": [
+        "Assign Categories, Not Rigid Recipes",
+        "Plan Oven Space, Allergies, and Serv",
+        "Set Up Self-Serve Stations and Easy "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | HOW TO HOST A LOW-STRESS POTLUCK NEIGH",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Everyday Living"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Winter & Home",
@@ -3905,13 +5925,34 @@
       }
     ],
     "slug": "spring-thaw-prep-protect-canadian-home-from-meltwater",
-    "takeaway": "Clearing snow two metres back from your foundation, extending downspouts onto clear slopes, and opening street catch basins stops late-winter meltwater before it reaches your basement.",
+    "takeaway": "Clearing snow 1.5 to 2 metres back from your foundation, extending downspouts onto clear slopes, and opening street catch basins stops late-winter meltwater before it reaches your basement.",
     "title": "Late-Winter Thaw Prep: Protecting Your Foundation Before the Snowpack Melts",
     "id": 96,
     "date": "2026-12-08",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #96 PLAYBOOK",
+      "steps": [
+        "Shovel Snow Back From Your Foundatio",
+        "Clear Downspouts, Extensions, and Ro",
+        "Open Curb Catch Basins and Monitor Y"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | LATE-WINTER THAW PREP: PROTECTING YOUR",
+      "specs": [
+        {
+          "label": "Time Window",
+          "val": "10 minutes"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Costco & Groceries",
@@ -3953,7 +5994,28 @@
     "date": "2026-11-18",
     "photoUrl": "assets/grocery-pantry.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #97 PLAYBOOK",
+      "steps": [
+        "Create an \"Eat First\" Clear Bin at E",
+        "Match Temperature and Humidity to Ea",
+        "Run a 10-Minute Fridge Reset Before "
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | ZERO-WASTE FRIDGE ZONES: STOP THROWING",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "1–2°C"
+        },
+        {
+          "label": "Read Time",
+          "val": "2 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Finance & Taxes",
@@ -3995,7 +6057,28 @@
     "date": "2026-10-29",
     "photoUrl": "",
     "photoCredit": "",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #98 PLAYBOOK",
+      "steps": [
+        "Size Your Cushion Around Essential C",
+        "Factor In Real-World Canadian Safety",
+        "Park the Cash Where It Is Safe, Liqu"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | SIZING A CANADIAN EMERGENCY FUND AROUN",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Finance & Taxes"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Car & Commute",
@@ -4037,48 +6120,90 @@
     "date": "2026-10-09",
     "photoUrl": "assets/car-commute.jpg",
     "photoCredit": "SmartLifeNotes Editorial",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #99 PLAYBOOK",
+      "steps": [
+        "What Free Automaker and Credit Card ",
+        "When a Paid Membership Pays for Itse",
+        "Matching Towing Limits to Your Drivi"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | CAA VS. CREDIT CARD AND AUTOMAKER ROAD",
+      "specs": [
+        {
+          "label": "Track",
+          "val": "Car & Commute"
+        },
+        {
+          "label": "Read Time",
+          "val": "3 min read"
+        }
+      ]
+    }
   },
   {
     "category": "Everyday Living",
-    "excerpt": "Waiting until a pipe bursts or an eavestrough overflows turns minor upkeep into a costly emergency. Spreading simple checks across Canada's four seasons protects your home value and prevents weekend repair marathons.",
+    "excerpt": "Break home maintenance into four focused seasonal checks—spring thaw, summer exterior, fall freeze-prep, and winter systems—to prevent costly water and heating failures.",
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Snowmelt and spring rain test every seam along your roof, eavestroughs, and foundation grading. Addressing minor drainage issues in April and May prevents damp basements during heavy summer storms. Pairing an outdoor walk-around with cooling system prep keeps your home comfortable when July heat arrives.",
+        "heading": "Spring Thaw & Summer Exterior Checks",
+        "body": "Once snow melts, inspect foundation grading, clear winter debris from eaves, and test sump pump float switches. In summer, check exterior caulking around windows and hose bibs before autumn rains arrive.",
         "bullets": [
-          "Walk the perimeter after a spring rain to check that downspouts carry water clear of basement walls.",
-          "Clear twigs and shingle grit from eavestroughs and inspect roof flashing around chimneys and vents.",
-          "Vacuum dust off exterior air-conditioner or heat-pump coils and test cooling before the first heatwave."
-        ],
-        "heading": "Spring Thaw and Summer Exterior Checks"
+          "Extend downspouts at least 1.5 metres away from the foundation wall.",
+          "Test your sump pump by pouring a bucket of water into the pit.",
+          "Clean dryer vents and AC condenser fins before peak summer heat."
+        ]
       },
       {
-        "body": "Preparation before the first hard frost saves thousands of dollars in burst pipes and wasted heating fuel. Sealing drafts and servicing heating equipment in September or October ensures everything runs efficiently when temperatures plunge. Never skip exterior plumbing shutdowns once overnight forecasts dip near freezing.",
+        "heading": "Fall Freeze-Prep Before November",
+        "body": "Shut off and drain exterior hose bibs before the first hard frost, swap in clean furnace filters, and inspect door sweeps and window weatherstripping.",
         "bullets": [
-          "Shut off indoor isolation valves for exterior hose bibs, then open outdoor taps to drain trapped water.",
-          "Swap in a clean furnace filter, book annual heating inspections if due, and clean out lint along the full dryer vent duct.",
-          "Re-caulk cracked exterior window trim and replace worn door weatherstripping to stop cold drafts."
-        ],
-        "heading": "Autumn Weatherproofing Before the First Deep Freeze"
+          "Shut off interior isolation valves for outdoor taps and bleed residual water.",
+          "Book furnace servicing early before the first -15°C cold snap.",
+          "Test smoke and carbon monoxide detectors when clocks fall back."
+        ]
       },
       {
-        "body": "Winter keeps windows sealed tight, which traps indoor moisture and raises the stakes on heating safety. A short monthly checklist keeps indoor air healthy and catches ice or condensation problems early. Turning safety tests into routine calendar reminders takes the guesswork out of home care.",
+        "heading": "Deep-Winter System Monitoring",
+        "body": "During sub-zero stretches, keep interior cabinet doors open along exterior plumbing walls on -25°C nights and monitor attic hatches or eaves for early ice-dam signs.",
         "bullets": [
-          "Test smoke and carbon monoxide alarms every time clocks change and keep fresh batteries on hand.",
-          "Watch eaves after heavy snowfalls for large icicles or ice dams, which signal poor attic insulation or ventilation.",
-          "Run bathroom exhaust fans for twenty minutes after showers to prevent window condensation and hidden mould."
-        ],
-        "heading": "Winter Safety and Monthly Indoor Habits"
+          "Keep indoor relative humidity matched to outdoor cold (20%–25% below -20°C).",
+          "Check HRV intake vents outside after heavy blowing snow.",
+          "Verify emergency flashlights and battery packs stay topped up."
+        ]
       }
     ],
     "slug": "annual-home-maintenance-calendar-canada",
-    "takeaway": "Bundle home upkeep into three seasonal checklists—spring drainage, autumn freeze-proofing, and winter safety—to prevent expensive emergencies.",
-    "title": "The 4-Season Canadian Home Checklist: Stop $5,000 Repairs Before They Start",
+    "takeaway": "Bundle home upkeep into four short seasonal checklists so water, ice, and furnace issues never catch you off guard.",
+    "title": "The 4-Season Canadian Home Checklist: Catching Small Leaks Early",
     "id": 100,
     "date": "2026-09-19",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
     "photoCredit": "Wikimedia Commons (Public domain)",
-    "cardVisual": "svg"
+    "cardVisual": "svg",
+    "diagram1": {
+      "header": "EVERYDAY LIVING | NOTE #100 PLAYBOOK",
+      "steps": [
+        "Spring Thaw & Summer Exterior Checks",
+        "Fall Freeze-Prep Before November",
+        "Deep-Winter System Monitoring"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | THE 4-SEASON CANADIAN HOME CHECKLIST: ",
+      "specs": [
+        {
+          "label": "Temp Threshold",
+          "val": "-15°C"
+        },
+        {
+          "label": "Target Rate / Share",
+          "val": "20%"
+        }
+      ]
+    }
   }
 ]

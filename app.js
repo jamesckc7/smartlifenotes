@@ -21,128 +21,64 @@ const pagination = document.getElementById("pagination");
 const searchInput = document.getElementById("searchInput");
 
 function buildPrimaryDiagramSvg(post) {
-  const cat = post.category || "";
-  if (cat.includes("Winter")) {
+  const d1 = post.diagram1 || {
+    header: `${(post.category || "").toUpperCase()} | PLAYBOOK`,
+    steps: (post.sections || []).slice(0, 3).map((s) => s.heading.slice(0, 34))
+  };
+  const steps = d1.steps || [];
+  const boxes = steps.slice(0, 3).map((st, idx) => {
+    const x = 32 + idx * 184;
+    const stroke = idx === 1 ? "#3e6ae1" : "#334155";
+    const accent = idx === 1 ? "#60a5fa" : "#ffffff";
+    const line1 = st.length > 22 ? st.slice(0, 22) : st;
+    const line2 = st.length > 22 ? st.slice(22, 42) : "";
     return `
-      <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Canadian home winter heat loss breakdown">
-        <rect width="600" height="260" fill="#070a0f"/>
-        <text x="36" y="34" fill="#9ca3af" font-size="11" font-family="monospace">CANADIAN HOME HEAT-LOSS BREAKDOWN | NOTE #${post.id}</text>
-        <rect x="36" y="58" width="380" height="24" fill="#3e6ae1"/><text x="430" y="75" fill="#ffffff" font-size="12" font-family="sans-serif">Windows &amp; Glass (30%)</text>
-        <rect x="36" y="96" width="320" height="24" fill="#60a5fa"/><text x="370" y="113" fill="#ffffff" font-size="12" font-family="sans-serif">Attic &amp; Roof (25%)</text>
-        <rect x="36" y="134" width="255" height="24" fill="#334155"/><text x="305" y="151" fill="#d1d5db" font-size="12" font-family="sans-serif">Air Leaks &amp; Doors (20%)</text>
-        <rect x="36" y="172" width="190" height="24" fill="#1e293b"/><text x="240" y="189" fill="#d1d5db" font-size="12" font-family="sans-serif">Walls &amp; Rim Joists (15%)</text>
-        <rect x="36" y="210" width="125" height="24" fill="#0f172a" stroke="#334155"/><text x="175" y="227" fill="#9ca3af" font-size="12" font-family="sans-serif">Basement Slab (10%)</text>
-      </svg>
+      <rect x="${x}" y="68" width="168" height="122" fill="#0b1119" stroke="${stroke}" stroke-width="${idx === 1 ? 2 : 1.5}"/>
+      <text x="${x + 84}" y="96" fill="${accent}" font-size="11" font-weight="700" text-anchor="middle" font-family="monospace">STEP 0${idx + 1}</text>
+      <text x="${x + 84}" y="128" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" font-family="sans-serif">${line1}</text>
+      ${line2 ? `<text x="${x + 84}" y="146" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">${line2}</text>` : ""}
     `;
-  }
-  if (cat.includes("Costco")) {
-    return `
-      <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Costco Canada price tag ending decoder">
-        <rect width="600" height="250" fill="#070a0f"/>
-        <text x="32" y="34" fill="#9ca3af" font-size="11" font-family="monospace">COSTCO CANADA PRICE TAG DECODER | NOTE #${post.id}</text>
-        <rect x="32" y="58" width="125" height="145" fill="#0b1119" stroke="#334155"/>
-        <text x="94" y="102" fill="#ffffff" font-size="24" font-weight="700" text-anchor="middle" font-family="monospace">.99</text>
-        <text x="94" y="135" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Regular Price</text>
-        <text x="94" y="155" fill="#64748b" font-size="10" text-anchor="middle" font-family="sans-serif">Wait for cycle</text>
+  }).join("");
 
-        <rect x="169" y="58" width="125" height="145" fill="#0b1119" stroke="#3e6ae1" stroke-width="2"/>
-        <text x="231" y="102" fill="#60a5fa" font-size="24" font-weight="700" text-anchor="middle" font-family="monospace">.97</text>
-        <text x="231" y="135" fill="#ffffff" font-size="11" text-anchor="middle" font-family="sans-serif">Clearance</text>
-        <text x="231" y="155" fill="#93c5fd" font-size="10" text-anchor="middle" font-family="sans-serif">Corp. markdown</text>
-
-        <rect x="306" y="58" width="125" height="145" fill="#0b1119" stroke="#334155"/>
-        <text x="368" y="102" fill="#ffffff" font-size="24" font-weight="700" text-anchor="middle" font-family="monospace">.00</text>
-        <text x="368" y="135" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Manager Deal</text>
-        <text x="368" y="155" fill="#64748b" font-size="10" text-anchor="middle" font-family="sans-serif">Warehouse only</text>
-
-        <rect x="443" y="58" width="125" height="145" fill="#0b1119" stroke="#ffffff"/>
-        <text x="505" y="102" fill="#ffffff" font-size="26" font-weight="700" text-anchor="middle" font-family="monospace">*</text>
-        <text x="505" y="135" fill="#ffffff" font-size="11" text-anchor="middle" font-family="sans-serif">Not Reordered</text>
-        <text x="505" y="155" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="sans-serif">Final stock run</text>
-      </svg>
-    `;
-  }
-  if (cat.includes("Finance")) {
-    return `
-      <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Canadian registered account priority ladder">
-        <rect width="600" height="250" fill="#070a0f"/>
-        <text x="32" y="34" fill="#9ca3af" font-size="11" font-family="monospace">CANADIAN ACCOUNT PRIORITY LADDER | NOTE #${post.id}</text>
-        <rect x="32" y="65" width="120" height="130" fill="#1e293b" stroke="#334155"/>
-        <text x="92" y="105" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" font-family="sans-serif">1. Match</text>
-        <text x="92" y="128" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">100% Instant</text>
-        <text x="92" y="146" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Employer ROI</text>
-
-        <rect x="170" y="65" width="120" height="130" fill="#0f172a" stroke="#3e6ae1" stroke-width="2"/>
-        <text x="230" y="105" fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" font-family="sans-serif">2. FHSA</text>
-        <text x="230" y="128" fill="#e5e7eb" font-size="11" text-anchor="middle" font-family="sans-serif">Tax Deductible</text>
-        <text x="230" y="146" fill="#e5e7eb" font-size="11" text-anchor="middle" font-family="sans-serif">+ Tax-Free Out</text>
-
-        <rect x="308" y="65" width="120" height="130" fill="#0f172a" stroke="#ffffff"/>
-        <text x="368" y="105" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" font-family="sans-serif">3. TFSA</text>
-        <text x="368" y="128" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Flexible Growth</text>
-        <text x="368" y="146" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Zero Clawback</text>
-
-        <rect x="446" y="65" width="120" height="130" fill="#0b1119" stroke="#334155"/>
-        <text x="506" y="105" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" font-family="sans-serif">4. RRSP</text>
-        <text x="506" y="128" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">High-Bracket</text>
-        <text x="506" y="146" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">Tax Deferral</text>
-      </svg>
-    `;
-  }
-  if (cat.includes("Car")) {
-    return `
-      <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Canadian cold-weather tire and braking curve">
-        <rect width="600" height="250" fill="#070a0f"/>
-        <text x="32" y="34" fill="#9ca3af" font-size="11" font-family="monospace">COLD-WEATHER TRACTION THRESHOLD (+7°C) | NOTE #${post.id}</text>
-        <line x1="50" y1="195" x2="550" y2="195" stroke="#334155" stroke-width="2"/>
-        <line x1="280" y1="55" x2="280" y2="195" stroke="#ffffff" stroke-dasharray="5 4"/>
-        <text x="280" y="218" fill="#ffffff" font-size="11" text-anchor="middle" font-family="monospace">+7°C RUBBER HARDENING CUTOFF</text>
-        <path d="M 60 95 Q 240 105 530 175" fill="none" stroke="#64748b" stroke-width="2.5"/>
-        <path d="M 60 135 Q 240 120 530 125" fill="none" stroke="#3e6ae1" stroke-width="3"/>
-        <text x="480" y="114" fill="#60a5fa" font-size="11" text-anchor="end" font-family="sans-serif">Winter Compound (Grip Retained)</text>
-        <text x="480" y="185" fill="#94a3b8" font-size="11" text-anchor="end" font-family="sans-serif">All-Season (Hardens Below +7°C)</text>
-      </svg>
-    `;
-  }
   return `
-    <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seasonal Canadian living workflow">
-      <rect width="600" height="250" fill="#070a0f"/>
-      <text x="32" y="34" fill="#9ca3af" font-size="11" font-family="monospace">SEASONAL EXECUTION CADENCE | NOTE #${post.id}</text>
-      <rect x="40" y="75" width="115" height="105" fill="#0b1119" stroke="#334155"/>
-      <text x="97" y="118" fill="#60a5fa" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">AUDIT</text>
-      <text x="97" y="140" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="sans-serif">Baseline Costs</text>
-      <rect x="175" y="75" width="115" height="105" fill="#0b1119" stroke="#3e6ae1" stroke-width="2"/>
-      <text x="232" y="118" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">PREP</text>
-      <text x="232" y="140" fill="#93c5fd" font-size="10" text-anchor="middle" font-family="sans-serif">Gear &amp; Kit</text>
-      <rect x="310" y="75" width="115" height="105" fill="#0b1119" stroke="#334155"/>
-      <text x="367" y="118" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">EXECUTE</text>
-      <text x="367" y="140" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="sans-serif">Low-Friction</text>
-      <rect x="445" y="75" width="115" height="105" fill="#0b1119" stroke="#ffffff"/>
-      <text x="502" y="118" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">REPEAT</text>
-      <text x="502" y="140" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="sans-serif">Seasonal Reset</text>
+    <svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${post.title} execution playbook">
+      <rect width="600" height="230" fill="#070a0f"/>
+      <text x="32" y="38" fill="#9ca3af" font-size="11" font-family="monospace">${d1.header}</text>
+      ${boxes}
     </svg>
   `;
 }
 
 function buildImpactChartSvg(post) {
+  const d2 = post.diagram2 || {
+    header: `KEY BENCHMARKS | NOTE #${post.id}`,
+    specs: [{ label: "Track", val: post.category }, { label: "Read Time", val: post.readTime }]
+  };
+  const specs = (d2.specs || []).slice(0, 4);
+  const cols = specs.length || 2;
+  const cardW = Math.floor(536 / cols) - 10;
+  const cards = specs.map((sp, idx) => {
+    const x = 32 + idx * (cardW + 12);
+    return `
+      <rect x="${x}" y="64" width="${cardW}" height="106" fill="#0b1119" stroke="${idx === 0 ? "#3e6ae1" : "#334155"}"/>
+      <text x="${x + 14}" y="94" fill="#9ca3af" font-size="10" font-family="monospace">${String(sp.label).toUpperCase()}</text>
+      <text x="${x + 14}" y="128" fill="#ffffff" font-size="15" font-weight="700" font-family="sans-serif">${String(sp.val).slice(0, 22)}</text>
+    `;
+  }).join("");
+
   return `
-    <svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Before and after household efficiency comparison">
-      <rect width="600" height="220" fill="#070a0f"/>
-      <text x="32" y="32" fill="#9ca3af" font-size="11" font-family="monospace">PRACTICAL IMPACT PROFILE | ${post.category.toUpperCase()}</text>
-      <text x="32" y="74" fill="#9ca3af" font-size="12" font-family="sans-serif">Default Habit Cost / Friction</text>
-      <rect x="32" y="84" width="460" height="24" fill="#1e293b" stroke="#334155"/>
-      <text x="504" y="101" fill="#9ca3af" font-size="12" font-family="monospace">100%</text>
-      <text x="32" y="138" fill="#ffffff" font-size="12" font-family="sans-serif">With Field Playbook Applied</text>
-      <rect x="32" y="148" width="245" height="24" fill="#3e6ae1"/>
-      <text x="290" y="165" fill="#60a5fa" font-size="12" font-family="monospace">~45–55% LOWER WASTE</text>
-      <text x="32" y="200" fill="#64748b" font-size="10" font-family="monospace">ESTIMATED READING TIME: ${post.readTime.toUpperCase()} | SLUG: ${post.slug}</text>
+    <svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${post.title} key benchmarks">
+      <rect width="600" height="210" fill="#070a0f"/>
+      <text x="32" y="36" fill="#9ca3af" font-size="11" font-family="monospace">${d2.header}</text>
+      ${cards}
+      <text x="32" y="192" fill="#64748b" font-size="10" font-family="monospace">SOURCE: ARTICLE FIELD SPECS | ${post.readTime.toUpperCase()}</text>
     </svg>
   `;
 }
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v8");
+    const res = await fetch("data/posts.json?v=20261228v10");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
