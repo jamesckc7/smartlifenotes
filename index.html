@@ -14,21 +14,33 @@
         <span class="brand-mark">SLN</span>
         <span>
           <strong>SmartLifeNotes</strong>
-          <small>Canadian Life Hacks &amp; Everyday Playbooks</small>
+          <small>Canadian Field Notes</small>
         </span>
       </a>
       <div class="search-wrap">
-        <input type="search" id="searchInput" placeholder="Search 100+ Canadian life hacks..." aria-label="Search articles" />
+        <input type="search" id="searchInput" placeholder="Search 100 Canadian field notes..." aria-label="Search articles" />
       </div>
     </div>
   </header>
 
   <main class="container">
     <section id="listView">
-      <div class="hero">
-        <span class="eyebrow">Canada-First Practical Guides</span>
-        <h1>Smarter everyday living across Canada.</h1>
-        <p>No-fluff hacks for Canadian winters, grocery &amp; Costco runs, TFSA/RRSP money moves, home efficiency, and daily routines.</p>
+      <div class="hero-stage">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">2026 Canadian Edition</span>
+            <h1>Smarter everyday living across Canada.</h1>
+            <p>Field-tested playbooks for -30&deg;C winters, Costco &amp; grocery runs, TFSA/RRSP rules, vehicle prep, and cutting recurring household bills.</p>
+            <div class="hero-stats">
+              <div><strong>100</strong><span>Field Notes</span></div>
+              <div><strong>5</strong><span>Core Tracks</span></div>
+              <div><strong>Dec 2026</strong><span>Latest Update</span></div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="assets/hero-canada.jpg" alt="Modern Canadian timber-and-glass cabin overlooking a snowy forest at dusk" class="hero-img" />
+          </div>
+        </div>
       </div>
 
       <div class="toolbar">
@@ -36,13 +48,14 @@
         <div class="count-label" id="resultCount">Loading articles...</div>
       </div>
 
+      <div id="featuredSlot"></div>
       <div class="post-grid" id="postGrid"></div>
 
       <div class="pagination" id="pagination"></div>
     </section>
 
     <article id="readerView" class="reader hidden">
-      <button class="back-btn" id="backBtn">&larr; Back to all articles</button>
+      <a href="#/" class="back-btn" id="backBtn">&larr; Back to all notes</a>
       <div class="reader-meta" id="readerMeta"></div>
       <h1 class="reader-title" id="readerTitle"></h1>
       <p class="reader-excerpt" id="readerExcerpt"></p>
@@ -54,7 +67,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 SmartLifeNotes &bull; smartlifenotes.com</span>
-      <span>Written in Canadian English</span>
+      <span>Canadian English Edition</span>
     </div>
   </footer>
 

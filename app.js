@@ -8,6 +8,7 @@ let currentPage = 1;
 const listView = document.getElementById("listView");
 const readerView = document.getElementById("readerView");
 const categoryTabs = document.getElementById("categoryTabs");
+const featuredSlot = document.getElementById("featuredSlot");
 const postGrid = document.getElementById("postGrid");
 const resultCount = document.getElementById("resultCount");
 const pagination = document.getElementById("pagination");
@@ -44,53 +45,76 @@ function renderCategories() {
   });
 }
 
+function postMatches(post, q) {
+  if (!q) return true;
+  if (
+    post.title.toLowerCase().includes(q) ||
+    post.excerpt.toLowerCase().includes(q) ||
+    post.category.toLowerCase().includes(q) ||
+    (post.takeaway || "").toLowerCase().includes(q)
+  ) {
+    return true;
+  }
+  return (post.sections || []).some(
+    (s) =>
+      s.heading.toLowerCase().includes(q) ||
+      s.body.toLowerCase().includes(q) ||
+      (s.bullets || []).some((b) => b.toLowerCase().includes(q))
+  );
+}
+
 function getFilteredPosts() {
   const q = searchQuery.trim().toLowerCase();
   return allPosts.filter((p) => {
     const matchCat = activeCategory === "All" || p.category === activeCategory;
-    const matchQuery =
-      !q ||
-      p.title.toLowerCase().includes(q) ||
-      p.excerpt.toLowerCase().includes(q) ||
-      p.category.toLowerCase().includes(q);
-    return matchCat && matchQuery;
+    return matchCat && postMatches(p, q);
   });
 }
 
 function renderList() {
   const filtered = getFilteredPosts();
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  resultCount.textContent = `${filtered.length} note${filtered.length === 1 ? "" : "s"}`;
+
+  let gridPosts = filtered;
+  if (currentPage === 1 && !searchQuery.trim() && filtered.length > 0) {
+    const lead = filtered[0];
+    gridPosts = filtered.slice(1);
+    featuredSlot.innerHTML = `
+      <a class="featured-card" href="#/post/${lead.slug}">
+        <span class="featured-tag">Featured Note &bull; ${lead.category} &bull; ${lead.date}</span>
+        <h2>${lead.title}</h2>
+        <p>${lead.excerpt}</p>
+        <span class="card-link">Read full field note (${lead.readTime}) &rarr;</span>
+      </a>
+    `;
+  } else {
+    featuredSlot.innerHTML = "";
+  }
+
+  const totalPages = Math.max(1, Math.ceil(gridPosts.length / PAGE_SIZE));
   if (currentPage > totalPages) currentPage = 1;
 
   const start = (currentPage - 1) * PAGE_SIZE;
-  const pageItems = filtered.slice(start, start + PAGE_SIZE);
+  const pageItems = gridPosts.slice(start, start + PAGE_SIZE);
 
-  resultCount.textContent = `${filtered.length} article${filtered.length === 1 ? "" : "s"}`;
-
-  if (!pageItems.length) {
-    postGrid.innerHTML = "<p>No matching articles found. Try another keyword or category.</p>";
+  if (!filtered.length) {
+    postGrid.innerHTML = "<p>No matching notes found. Try another keyword or category.</p>";
   } else {
     postGrid.innerHTML = pageItems
       .map(
-        (post) => `
-      <article class="card" data-slug="${post.slug}">
+        (post, idx) => `
+      <a class="card" href="#/post/${post.slug}" style="animation-delay:${idx * 20}ms">
         <div class="card-meta">
           <span class="card-cat">${post.category}</span>
-          <span>${post.readTime}</span>
+          <span>${post.date} &bull; ${post.readTime}</span>
         </div>
         <h2>${post.title}</h2>
         <p>${post.excerpt}</p>
-        <span class="card-link">Read guide &rarr;</span>
-      </article>
+        <span class="card-link">Read note &rarr;</span>
+      </a>
     `
       )
       .join("");
-
-    postGrid.querySelectorAll(".card").forEach((card) => {
-      card.addEventListener("click", () => {
-        window.location.hash = `#/post/${card.dataset.slug}`;
-      });
-    });
   }
 
   renderPagination(totalPages);
@@ -101,14 +125,17 @@ function renderPagination(totalPages) {
     pagination.innerHTML = "";
     return;
   }
-  let html = "";
+  let html = `<button class="page-btn" data-page="${currentPage - 1}" ${currentPage === 1 ? "disabled" : ""}>&larr; Prev</button>`;
   for (let i = 1; i <= totalPages; i++) {
     html += `<button class="page-btn ${i === currentPage ? "active" : ""}" data-page="${i}">${i}</button>`;
   }
+  html += `<button class="page-btn" data-page="${currentPage + 1}" ${currentPage === totalPages ? "disabled" : ""}>Next &rarr;</button>`;
   pagination.innerHTML = html;
   pagination.querySelectorAll(".page-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      currentPage = Number(btn.dataset.page);
+      const target = Number(btn.dataset.page);
+      if (target < 1 || target > totalPages) return;
+      currentPage = target;
       renderList();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -144,21 +171,16 @@ function renderReader(slug) {
     })
     .join("");
 
-  const takeaway = post.takeaway ? `<blockquote><strong>Quick Takeaway:</strong> ${post.takeaway}</blockquote>` : "";
+  const takeaway = post.takeaway ? `<blockquote><strong>Field Takeaway:</strong> ${post.takeaway}</blockquote>` : "";
   document.getElementById("readerBody").innerHTML = bodyHtml + takeaway;
 
   const prev = allPosts[index - 1];
   const next = allPosts[index + 1];
   const nav = document.getElementById("readerNav");
   nav.innerHTML = `
-    ${prev ? `<button data-slug="${prev.slug}">&larr; ${prev.title}</button>` : `<span></span>`}
-    ${next ? `<button data-slug="${next.slug}">${next.title} &rarr;</button>` : `<span></span>`}
+    ${prev ? `<a href="#/post/${prev.slug}">&larr; ${prev.title}</a>` : `<span></span>`}
+    ${next ? `<a href="#/post/${next.slug}">${next.title} &rarr;</a>` : `<span></span>`}
   `;
-  nav.querySelectorAll("button").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      window.location.hash = `#/post/${btn.dataset.slug}`;
-    });
-  });
 
   listView.classList.add("hidden");
   readerView.classList.remove("hidden");
@@ -176,10 +198,6 @@ function handleRoute() {
     renderList();
   }
 }
-
-document.getElementById("backBtn").addEventListener("click", () => {
-  window.location.hash = "#/";
-});
 
 searchInput.addEventListener("input", (e) => {
   searchQuery = e.target.value;
