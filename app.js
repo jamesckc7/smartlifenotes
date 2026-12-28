@@ -142,7 +142,7 @@ function buildImpactChartSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v5");
+    const res = await fetch("data/posts.json?v=20261228v6");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -307,7 +307,7 @@ function renderReader(slug) {
     </figure>
   `;
 
-  const photo = post.photoUrl || CATEGORY_PHOTOS[post.category];
+  const photo = post.photoUrl || "";
   const credit = post.photoCredit ? ` (${post.photoCredit})` : "";
   const photoFigure = photo
     ? `<figure class="visual-figure"><img src="${photo}" alt="${post.title}" referrerpolicy="no-referrer" style="width:100%;max-height:360px;object-fit:cover;display:block;" /><figcaption>Visual Reference: ${post.category} — ${post.title}${credit}</figcaption></figure>`
