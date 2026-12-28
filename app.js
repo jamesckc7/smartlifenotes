@@ -142,7 +142,7 @@ function renderList() {
     const lead = filtered[0];
     gridPosts = filtered.slice(1);
     featuredSlot.innerHTML = `
-      <a class="featured-card" href="#/post/${lead.slug}">
+      <a class="featured-card" href="posts/${lead.slug}.html">
         <span class="featured-tag">Featured Note &bull; ${lead.category} &bull; ${lead.date}</span>
         <h2>${lead.title}</h2>
         <p>${lead.excerpt}</p>
@@ -170,7 +170,7 @@ function renderList() {
             ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildPrimaryDiagramSvg(post)}</div>`
             : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
         return `
-      <a class="card" href="#/post/${post.slug}" style="animation-delay:${idx * 20}ms">
+      <a class="card" href="posts/${post.slug}.html" style="animation-delay:${idx * 20}ms">
         ${visual}
         <div class="card-body">
           <div class="card-meta">
