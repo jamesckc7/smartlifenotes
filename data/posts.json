@@ -1,5 +1,72 @@
 [
   {
+    "id": 102,
+    "category": "Finance & Taxes",
+    "title": "7 Year-End Tax Moves Before December 31: A Canadian CPA Checklist",
+    "slug": "7-year-end-tax-moves-before-december-31-canadian-cpa-102",
+    "date": "2026-12-28",
+    "readTime": "4 min read",
+    "excerpt": "Most Canadians wait until March to think about taxes, when half the best deadlines already passed on December 31. Here is the practical year-end checklist Canadian CPA Gabrielle Talks Money walks through before the clock runs out.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg",
+    "sections": [
+      {
+        "heading": "Lock In Registered Account Deadlines Before Midnight",
+        "body": "While RRSP contributions for the 2026 tax year stay open until March 1, 2027, several other registered accounts rely strictly on the December 31 calendar cutoff. As Canadian CPA Gabrielle Talks Money points out in her year-end breakdown, missing the calendar year-end on an FHSA or RESP permanently delays or shrinks your government room and grants.",
+        "bullets": [
+          "Open an FHSA with at least $1 before December 31 if you qualify as a first-time buyer, because the $8,000 carry-forward clock only starts once the account exists.",
+          "Contribute $2,500 per child to an RESP before December 31 to capture the full $500 (20%) Canada Education Savings Grant for the year, or $5,000 if catching up one missed year.",
+          "If you plan to pull cash from a TFSA soon, withdraw before December 31 rather than in early January so that withdrawn room returns on January 1 instead of waiting a full extra year."
+        ]
+      },
+      {
+        "heading": "Harvest Non-Registered Losses Without Triggering the 30-Day Trap",
+        "body": "If you hold losing stocks or ETFs in a taxable non-registered account, selling them before year-end lets you offset capital gains from this year, or carry losses back up to three prior years. Since Canadian markets moved to T+1 settlement, your trade must actually settle on or before the last business day of December to count for the current tax year.",
+        "bullets": [
+          "Place tax-loss sell orders at least one to two business days before the final TSX or US trading day of December so T+1 settlement clears in time.",
+          "Wait at least 31 calendar days before buying back the same security—or an identical index ETF—in your own account, your spouse's account, or your TFSA/RRSP to avoid CRA's superficial loss rule.",
+          "Match capital losses against capital gains first; you cannot use a capital loss to reduce regular T4 employment income."
+        ]
+      },
+      {
+        "heading": "Pay Deductible Expenses and Business Gear Before December 31",
+        "body": "Tax credits and business write-offs follow cash-basis or put-into-use dates tied to December 31. Paying a deductible expense on December 30 puts the credit on this spring's return, while waiting until January 2 pushes that tax relief out by twelve months.",
+        "bullets": [
+          "Settle charitable donations, medical bills, and eligible childcare or investment counsel fees by December 31 and keep dated receipts.",
+          "If you are self-employed or incorporated, buy and put needed laptops, cameras, or tools into use before December 31 to start claiming Capital Cost Allowance (CCA) this year.",
+          "If you turned 71 this year, convert your RRSP into a RRIF (or annuity) by December 31 and make any final personal or spousal RRSP contribution before conversion."
+        ]
+      }
+    ],
+    "takeaway": "Treat December 31—not April 30—as your real Canadian tax deadline: open your FHSA, fund RESP grants, time TFSA withdrawals, settle T+1 tax-loss sales, and pay deductible receipts before the year closes.",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #102 PLAYBOOK",
+      "steps": [
+        "Open FHSA & Fund RESP",
+        "Settle T+1 Losses",
+        "Pay Dec 31 Receipts"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #102",
+      "specs": [
+        {
+          "label": "Cutoff Date",
+          "val": "Dec 31 (T+1)"
+        },
+        {
+          "label": "Superficial Rule",
+          "val": "30-Day Wait"
+        },
+        {
+          "label": "RESP Grant",
+          "val": "20% ($500/yr)"
+        }
+      ]
+    }
+  },
+  {
     "category": "Finance & Taxes",
     "diagram1": {
       "header": "FINANCE & TAXES | NOTE #101 PLAYBOOK",
