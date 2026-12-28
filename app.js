@@ -1,5 +1,11 @@
 const PAGE_SIZE = 12;
 
+const CATEGORY_PHOTOS = {
+  "Winter & Home": "assets/hero-canada.jpg",
+  "Costco & Groceries": "assets/grocery-pantry.jpg",
+  "Car & Commute": "assets/car-commute.jpg",
+};
+
 let allPosts = [];
 let activeCategory = "All";
 let searchQuery = "";
@@ -293,8 +299,13 @@ function renderReader(slug) {
     </figure>
   `;
 
+  const photo = CATEGORY_PHOTOS[post.category];
+  const photoFigure = photo
+    ? `<figure class="visual-figure"><img src="${photo}" alt="${post.title}" style="width:100%;max-height:360px;object-fit:cover;display:block;" /><figcaption>Visual Reference: ${post.category} — ${post.title}</figcaption></figure>`
+    : "";
+
   const sections = post.sections || [];
-  let bodyHtml = "";
+  let bodyHtml = photoFigure;
   sections.forEach((sec, idx) => {
     const bullets = (sec.bullets || []).map((b) => `<li>${b}</li>`).join("");
     bodyHtml += `
