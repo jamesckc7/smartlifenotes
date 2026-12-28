@@ -68,7 +68,7 @@
         "body": "Manufacturer rebates, shown as instant savings with an end date on the sign, work differently from .97 clearance cuts. A .97 price has no advertised end date and can drop even lower if pallets sit unsold through the week. Knowing whether a discount is temporary or final keeps you from overbuying pantry goods you do not have room to store.",
         "bullets": [
           "Take a quick photo of .97 signs on seasonal gear so you can track whether the price drops again the following week.",
-          "Check Costco Canada's online warehouse pricing if you want to verify whether a clearance tag is local or nationwide.",
+          "Check regional Costco warehouse tracker communities (such as Cocowest or Cocoeast) or call your local warehouse with the item number to verify whether a .97 clearance is local or chain-wide.",
           "Stash your savings in a dedicated grocery envelope or high-interest TFSA buffer instead of spending the difference on impulse aisle finds."
         ],
         "heading": "Timing Your Purchase Without Overbuying"
@@ -376,7 +376,7 @@
         "heading": "Anchor Your Morning With a 10,000-Lux Light Routine"
       },
       {
-        "body": "Because dietary sources alone rarely cover winter needs, many Canadians rely on daily vitamin D3 supplements during dark months. Liquid drops or softgels are inexpensive in and easy to keep next to your kettle or toothbrush so you never forget them. Always confirm your ideal dosage with a family doctor or local pharmacist, especially if you have existing health conditions. Ask your pharmacist whether daily vitamin D3 drops or tablets fit your age, diet, and provincial lab guidelines. Take your vitamin D supplement alongside a breakfast that contains healthy fats, such as eggs or avocado, to support absorption.",
+        "body": "Because dietary sources alone rarely cover winter needs, many Canadians rely on daily vitamin D3 supplements during dark months. Liquid drops or softgels are inexpensive in Canada and easy to keep next to your kettle or toothbrush so you never forget them. Always confirm your ideal dosage with a family doctor or local pharmacist, especially if you have existing health conditions. Ask your pharmacist whether daily vitamin D3 drops or tablets fit your age, diet, and provincial lab guidelines. Take your vitamin D supplement alongside a breakfast that contains healthy fats, such as eggs or avocado, to support absorption.",
         "bullets": [],
         "heading": "Keep Vitamin D Consistent With Simple Cues"
       },
@@ -531,7 +531,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Laminated windshield glass expands rapidly wherever hot water touches it while surrounding edges remain locked at -20°C. That uneven stress concentrates directly around existing rock chips, often splitting the outer layer across your entire field of view in seconds.",
+        "body": "Auto glass expands unevenly when exposed to sudden temperature swings. Pouring hot or even warm tap water onto a -20°C windshield creates rapid thermal stress along microscopic stone chips and can crack the glass within seconds.",
         "bullets": [
           "Never pour boiling, hot, or even lukewarm tap water across frozen auto glass—even mild water can refreeze into a thicker glaze.",
           "Start your cabin defroster fan on low-to-medium warm heat so glass temperature rises evenly from the base upward.",
@@ -540,7 +540,7 @@
         "heading": "How Thermal Shock Cracks Auto Glass"
       },
       {
-        "body": "A homemade alcohol de-icer spray softens stubborn freezing rain on contact so you spend less time scraping in the wind. Always pair gentle chemical loosening with a proper polycarbonate scraper instead of improvised tools that gouge glass.",
+        "body": "Mix two parts 70%+ isopropyl alcohol with one part water (plus two drops of dish soap) in a trigger spray bottle. It melts frost on contact down to -25°C so a soft rubber squeegee clears the glass without scratching.",
         "bullets": [
           "Mix two parts 70% isopropyl alcohol with one part cold water in a trigger bottle to melt frost rapidly without refreezing.",
           "Use a dedicated polycarbonate or brass-edge ice scraper rather than metal shovels, spatulas, or plastic loyalty cards.",
@@ -549,7 +549,7 @@
         "heading": "Rapid Frost Clearing Without Scratching"
       },
       {
-        "body": "Stopping moisture from bonding to the glass overnight cuts five frustrating minutes off your morning commute. Simple airflow and physical barriers keep frost loose even when freezing drizzle rolls through after midnight.",
+        "body": "Before locking up for the night, crack a door or window for 30 to 60 seconds to dump warm cabin humidity, then clamp a fitted snow cover or cardboard sheet under the wipers so frost never bonds to the glass.",
         "bullets": [
           "Clamp a fitted windshield frost cover inside your front doors before freezing rain or lake-effect snowstorms hit.",
           "Crack a window for 30 seconds as you park in the evening to vent warm, moist cabin air and prevent interior frost.",
@@ -573,9 +573,9 @@
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "Day-use vehicle permits add up quickly if your household visits provincial parks more than four or five times between May and October. An annual or seasonal provincial pass often pays for itself within a handful of weekend trips and saves time at busy gatehouses. Before buying, check whether your favourite trails require separate advance day-use reservations during peak summer hours.",
+        "body": "Day-use vehicle permits add up quickly if your household visits provincial parks more than four or five times between May and October. An annual or seasonal provincial pass often pays for itself within a handful of weekend trips and saves time at busy gatehouses. Before buying, check whether your favourite trails require separate advance day-use reservations during peak summer hours. Many Canadian public library systems (including dozens of Ontario branches) also lend out free day-use provincial park vehicle passes on a standard library card.",
         "bullets": [
-          "Calculate how many park visits you plan this year to see whether a seasonal pass beats paying \\$12 to \\$22 per day.",
+          "Calculate how many paid park visits you plan this year to see whether a seasonal pass beats daily vehicle fees (roughly $12 to $22 per day in provinces like Ontario and Alberta's Kananaskis, while most BC Parks remain free for day-use parking).",
           "Borrow free provincial or regional park vehicle passes from participating public libraries before committing to an annual pass.",
           "Register multiple household licence plates only where your province's rules allow it, or keep a shared family pass in your primary trip vehicle."
         ],
@@ -643,7 +643,7 @@
     ],
     "slug": "furnace-filter-rules-canadian-homeowners",
     "takeaway": "Matching a MERV 8–11 filter to your furnace and checking it monthly during peak cold protects both your comfort and your blower motor.",
-    "title": "Furnace Filter Rules Every Canadian Homeowner Should Follow",
+    "title": "The Furnace Filter Mistake That Trips Your Heat in a -25°C Cold Snap",
     "id": 16,
     "date": "2026-12-24",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shoveling_snow_at_Mammoth_%2822674316369%29.jpg/960px-Shoveling_snow_at_Mammoth_%2822674316369%29.jpg",
@@ -693,7 +693,7 @@
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Promotional savings rates from Canadian online banks and fintechs look tempting, but teaser rates often expire right when you stop paying attention. Here is how to evaluate EQ Bank, Wealthsimple, and promo chasers without sacrificing convenience.",
+    "excerpt": "Bank promo rates love advertising juicy 120-day yields that quietly collapse to 0.5%—or only apply to 'new deposits.' Run the blended math before moving your emergency fund.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -705,7 +705,7 @@
         "heading": "Spotting the Catch in 120-Day Promotional Rates"
       },
       {
-        "body": "Modern Canadian cash accounts blur the line between chequing and high-interest savings. Platforms like EQ Bank and Wealthsimple Cash pay competitive everyday interest with no monthly fees, free Interac e-Transfers, and direct payroll deposit options—often adding extra interest boosts when you route your paycheque there. Having a strong baseline account eliminates the hassle of chasing every new 120-day bank offer.",
+        "body": "Modern Canadian cash accounts blur the line between chequing and high-interest savings. Platforms like EQ Bank and Wealthsimple chequing pay competitive everyday interest with no monthly fees, free Interac e-Transfers, and direct payroll deposit options—often adding extra interest boosts when you route your paycheque there. Having a strong baseline account eliminates the hassle of chasing every new 120-day bank offer.",
         "bullets": [
           "Direct at least $2,000 per month in qualifying payroll deposits if your provider unlocks a higher permanent interest tier for doing so.",
           "Confirm CDIC coverage limits—and check whether a fintech spreads deposits across partner trust banks—before parking large sums.",
@@ -725,7 +725,7 @@
     ],
     "slug": "high-interest-savings-promos-eq-wealthsimple",
     "takeaway": "Anchor your emergency fund in a strong everyday rate with direct-deposit perks, and only chase promotional offers when the after-tax gain justifies the transfer effort.",
-    "title": "High-Interest Savings Promos in Canada: Getting More from EQ, Wealthsimple, and Teaser Rates",
+    "title": "Chasing 5% HISA Teaser Rates in Canada? Here's the Fine-Print Catch",
     "id": 18,
     "date": "2026-11-14",
     "photoUrl": "",
@@ -796,7 +796,7 @@
         "heading": "Stream Documentaries and Learn Skills for Free"
       },
       {
-        "body": "Beyond screens, major Canadian library systems partner with museums, science centres, art galleries, and zoos to offer free family admission passes. Programmes like Toronto's tpl:map or Vancouver's Inspiration Pass let cardholders book passes online or pick them up at local branches. Grabbing just two family museum passes a year can easily save \\$100 or more.",
+        "body": "Beyond screens, major Canadian library systems partner with museums, science centres, art galleries, and zoos to offer free family admission passes. Programmes like Toronto's tpl:map, Calgary Public Library's Sun Life Arts + Culture Pass, or Ottawa Public Library's museum passes let cardholders book free admissions online or at local branches (availability varies by municipality). Grabbing just two family museum passes a year can easily save $100 or more.",
         "bullets": [
           "Search your library website for \"museum pass,\" \"attraction pass,\" or \"discovery pass\" to see which local venues participate.",
           "Check when weekly pass inventory refreshes online and book promptly, especially ahead of March Break or rainy weekends.",
@@ -820,10 +820,10 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "One fixed humidity target does not work across an entire Canadian winter because cold glass acts as a dehumidifier inside your home. When it is -20 °C outside, keeping indoor air at 45% relative humidity almost guarantees frost along window sills and hidden mould inside wall cavities.",
+        "body": "Interior condensation means your indoor humidity is set too high for the outdoor cold. Target 35%–40% indoor relative humidity when it is 0°C to -10°C outside, and step down to 20%–25% once temperatures drop below -20°C.",
         "bullets": [
           "Aim for 35% to 40% indoor relative humidity when outdoor temperatures hover around 0 °C to -10 °C.",
-          "Step the humidistat down to 25% to 30% whenever forecasts dip to -20 °C or colder for multiple days.",
+          "Step the humidistat down to 20% to 25% whenever forecasts dip to -20 °C or colder for multiple days.",
           "Place an inexpensive digital hygrometer in your main hallway so you are not guessing by static shocks alone."
         ],
         "heading": "Follow the Outdoor Temperature Rule"
@@ -1017,7 +1017,7 @@
     ],
     "slug": "decluttering-with-the-90-90-rule-canada",
     "takeaway": "Pairing the 90/90 rule with a realistic seasonal check clears idle clutter quickly while protecting the four-season gear Canadians genuinely need.",
-    "title": "Decluttering With the 90/90 Rule (Without Tossing Your Winter Gear)",
+    "title": "The 90/90 Decluttering Rule—Adapted So You Don't Toss $400 Winter Gear",
     "id": 25,
     "date": "2026-10-04",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
@@ -1026,7 +1026,7 @@
   },
   {
     "category": "Winter & Home",
-    "excerpt": "Water expands with enough force to split copper and PEX lines overnight, turning a quiet -30 °C cold snap into thousands of in basement repairs. A few preventative checks before bedtime keep water moving safely.",
+    "excerpt": "Water expands with enough force to split copper and PEX lines overnight, turning a quiet -30 °C cold snap into thousands of dollars in basement repairs. A few preventative checks before bedtime keep water moving safely.",
     "readTime": "2 min read",
     "sections": [
       {
@@ -1165,7 +1165,7 @@
         "heading": "Why Silicone Outperforms Natural Rubber"
       },
       {
-        "body": "Even premium silicone edges rip easily if you flick the wiper stalk while the blade is glued to icy glass. A couple of evening habits protect the wiping lip and keep your wiper motor linkage safe from burnout.",
+        "body": "Turn off rain-sensing auto wipers before shutting off the engine so frozen blades do not strip the wiper motor gear on morning startup. On freezing rain nights, slip wiper sleeves or cardboard under the blades and clear the windshield with the defroster before wiping.",
         "bullets": [
           "Confirm your wiper stalk is clicked firmly to \"off\" before shutting down the engine so auto-wipers do not shred on frozen glass next morning.",
           "Wait until your lower windshield defroster melts the ice bond before gently flexing frozen blades free by hand.",
@@ -1227,7 +1227,7 @@
     ],
     "slug": "sunday-45-minute-reset-routine",
     "takeaway": "Three focused 15-minute sprints on Sunday afternoon eliminate Monday morning chaos while leaving the rest of your weekend free to rest.",
-    "title": "The Sunday 45-Minute Reset for Stress-Free Canadian Mondays",
+    "title": "The 45-Minute Sunday Reset That Saves Your Monday (and Your Grocery Bill)",
     "id": 30,
     "date": "2026-10-03",
     "photoUrl": "assets/hero-canada.jpg",
@@ -1296,7 +1296,7 @@
         "bullets": [
           "Check Flashfood while sitting in the grocery parking lot before heading inside for full-price meat or dairy.",
           "Keep reusable freezer bags in your trunk so impromptu markdown pickups stay chilled on the drive home.",
-          "Set a strict weekly budget in for surprise bags so treats stay an affordable bonus rather than a habit."
+          "Set a strict weekly budget in CAD for surprise bags so treats stay an affordable bonus rather than a habit."
         ],
         "heading": "Keeping Rescue Apps Focused on Real Needs"
       }
@@ -1354,7 +1354,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Being able to clear packed snow around your tires or warn approaching traffic comes first when you slide onto a shoulder. Lightweight, purpose-built tools take up minimal boot space while helping you self-recover from shallow snowbanks.",
+        "body": "Pack four non-negotiable recovery items: a collapsible aluminum snow shovel, traction mats (or a bag of coarse grit/non-clumping cat litter), heavy-gauge booster cables or a lithium jump pack, and reflective road triangles.",
         "bullets": [
           "Pack a collapsible aluminum snow shovel, folding traction boards, and a small sealed bag of coarse grit or non-clumping cat litter.",
           "Carry rechargeable LED road pucks or reflective triangles so snowplows and transports spot your vehicle early in whiteouts.",
@@ -1368,7 +1368,7 @@
         "heading": "Warmth, Calories, and Reliable Backup Power"
       },
       {
-        "body": "Drifting snow can seal your tailpipe within minutes, sending deadly carbon monoxide back into an idling cabin. Following strict ventilation and engine-cycling habits keeps your emergency shelter safe.",
+        "body": "If stranded in a blizzard, clear all snow away from the exhaust tailpipe before starting the car, crack a downwind window 1 cm for fresh air, and cycle the engine for 10 minutes per hour to conserve fuel while keeping the cabin livable.",
         "bullets": [
           "Step out to clear snow around your exhaust tailpipe every 20 minutes before running the engine for short 10-minute warm-up cycles.",
           "Crack a downwind window slightly whenever the engine is idling to maintain fresh cross-ventilation inside the cabin.",
@@ -1408,7 +1408,7 @@
       {
         "body": "Under CRA guidelines, you generally need to keep supporting tax records and receipts for six years from the end of the last tax year they relate to. Keeping an annual cloud folder backed up in two places keeps you audit-ready without overflowing filing cabinets. Spend five minutes on the first Sunday of each month clearing your inbox and camera roll into those folders.",
         "bullets": [
-          "Maintain an active \"Tax-Year\" folder for charitable donation receipts, medical bills, transit passes where applicable, and eligible home-office expenses.",
+          "Maintain an active \"Tax-Year\" folder for charitable donation receipts, medical bills, eligible home-office expenses, and provincial senior transit credits where applicable.",
           "Back up your annual receipt archive automatically to an encrypted cloud drive or an external hard drive stored safely at home.",
           "Shred non-warranty paper slips once you verify the digital PDF is sharp, complete, and backed up."
         ],
@@ -1598,7 +1598,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "With many Canadian fares—including Air Canada Basic and WestJet UltraBasic—charging steep fees for checked luggage or even overhead bins on bare-bones tickets, compact packing saves real every trip. Packing cubes compress soft fabrics, eliminate wasted corners inside your suitcase, and stop folded shirts from turning into a tangled heap by day two. They also let you pull out one outfit without exploding your entire bag in a cramped hotel room.",
+        "body": "With many Canadian fares—including Air Canada Basic and WestJet UltraBasic—charging steep fees for checked luggage or even overhead bins on bare-bones tickets, compact packing saves real money every trip. Packing cubes compress soft fabrics, eliminate wasted corners inside your suitcase, and stop folded shirts from turning into a tangled heap by day two. They also let you pull out one outfit without exploding your entire bag in a cramped hotel room.",
         "bullets": [
           "Choose lightweight nylon compression cubes for sweaters and denim, reserving standard mesh cubes for socks and underwear.",
           "Test-fit your cube layout inside your airline's exact personal-item or carry-on sizer dimensions before booking ultra-basic fares.",
@@ -1771,7 +1771,7 @@
         "heading": "Why Regular Carpet Soap Fails on Salt"
       },
       {
-        "body": "You do not need an expensive detailing shop to erase chalky winter boot prints along your driver-side sill. Fifteen minutes with basic kitchen staples leaves dark cabin carpets looking factory-fresh again.",
+        "body": "Mix a 50/50 solution of warm water and plain white vinegar in a spray bottle. Saturate the white salt crust, let it sit for five minutes to dissolve the calcium chloride crystals, agitate with a stiff nylon brush, and blot dry with clean microfibre towels.",
         "bullets": [
           "Mist the white salt ridge lightly with your warm vinegar mix and let it dwell for five minutes to soften hard crusts.",
           "Agitate gently along the carpet pile using a soft nylon interior brush, then rinse lightly with a damp plain-water cloth.",
@@ -1815,7 +1815,7 @@
         "body": "Most NEXUS headaches happen over forgotten snacks or misunderstanding duty-free limits rather than major purchases. Even an accidental orange, avocado, or half-eaten sandwich in a tote bag violates agricultural declarations if left unreported. When in doubt, declare everything verbally or at the kiosk—honest declarations rarely cause trouble, whereas failing to mention an item can cost your membership.",
         "bullets": [
           "Clean out your glovebox, cooler, and backpack pockets before reaching the booth so forgotten fruit or meat snacks never surprise you.",
-          "Track personal exemption limits in based on trip length (such as 24-hour, 48-hour, and 7-day thresholds) and keep receipts bundled together.",
+          "Track personal exemption limits in CAD based on trip length (such as 24-hour, 48-hour, and 7-day thresholds) and keep receipts bundled together.",
           "Declare every single purchase, gift, pet food bag, and agricultural item clearly at the kiosk or to the officer—never guess that an item is too small to mention."
         ],
         "heading": "Declare Food, Gifts, and Totals Without Guesswork"
@@ -1980,7 +1980,7 @@
         "heading": "Why Freezing Weather Cuts EV Range"
       },
       {
-        "body": "Warming thick winter air inside an SUV cabin burns far more kilowatt-hours than heating the surfaces touching your body. Shifting how you warm up stretches daily range effortlessly on icy mornings.",
+        "body": "Always schedule cabin and battery pre-heating for 30 minutes before departure while still plugged into your home Level 2 charger—drawing shore power instead of battery capacity preserves up to 15% of winter range.",
         "bullets": [
           "Rely on heated seats and the heated steering wheel first so you can set cabin climate comfortably around 18°C to 19°C.",
           "Engage Driver-Only or Eco climate mode during solo commutes so empty rear passenger vents do not waste energy.",
@@ -1989,7 +1989,7 @@
         "heading": "Heat Your Seat, Not the Whole Cabin"
       },
       {
-        "body": "Plugging a chilled battery straight into a public DC fast charger often yields sluggish charging speeds for the first twenty minutes. Smart route planning and proper tire pressure keep winter road trips predictable.",
+        "body": "On highway trips, always enter your DC fast-charging stop into the car's native navigation system rather than driving there manually. This triggers automatic battery preconditioning so the pack accepts peak charging speed upon arrival.",
         "bullets": [
           "Select your upcoming DC fast charger in the vehicle’s built-in navigation system so automatic battery pre-heating runs before you arrive.",
           "Check winter tire pressures weekly—under-inflated tires hurt EV efficiency noticeably as temperatures plunge.",
@@ -2041,7 +2041,7 @@
       }
     ],
     "slug": "neighbourhood-tool-sharing-save-money-garage-space",
-    "takeaway": "Sharing seldom-used seasonal tools through local tool libraries or a clear street-level agreement saves hundreds of dollars in while reclaiming your garage.",
+    "takeaway": "Sharing seldom-used seasonal tools through local tool libraries or a clear street-level agreement saves hundreds of dollars while reclaiming your garage.",
     "title": "Neighbourhood Tool-Sharing: Save Hundreds and Reclaim Your Garage Space",
     "id": 50,
     "date": "2026-09-29",
@@ -2097,7 +2097,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Buying shelf-stable proteins and grains in bulk from Costco Canada keeps dinner costs predictable when fresh winter produce spikes in price. Focus on versatile staples that store flat or stack neatly, giving your kitchen reliable meal building blocks during mid-February cold snaps.",
+        "body": "Skip emergency kits you never touch and stock versatile staples you rotate weekly: dried red lentils, canned chickpeas, rolled oats, brown rice, crushed San Marzano tomatoes, Better Than Bouillon paste, and Dijon mustard.",
         "bullets": [
           "Keep multi-packs of canned wild Pacific salmon, chickpeas, and black beans on hand for fast protein.",
           "Stock 4 kg to 8 kg bags of rolled oats, red lentils, and basmati rice in airtight food-grade bins.",
@@ -2126,7 +2126,7 @@
     ],
     "slug": "canadian-winter-pantry-staples",
     "takeaway": "A well-rotated winter pantry of bulk grains, shelf-stable proteins, and bold flavour builders protects both your dinner routine and your grocery budget during harsh Canadian weather.",
-    "title": "Pantry Staples for Canadian Winters: A Practical Stockpile Guide",
+    "title": "The Canadian Winter Pantry: Bulk Staples That Actually Get Eaten",
     "id": 52,
     "date": "2026-11-27",
     "photoUrl": "assets/grocery-pantry.jpg",
@@ -2135,11 +2135,11 @@
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Canadian wireless bills do not have to eat up your monthly budget if you look past the big three's flagship plans. Switching to flanker or prepaid carriers can cut your bill in half without sacrificing reliable coverage.",
+    "excerpt": "Paying $85/month to Rogers, Bell, or Telus for the exact same towers Koodo, Public Mobile, and Fizz use for $35? Here is how to port your number in 15 minutes without losing 2FA texts.",
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "The Big Three carriers charge a steep premium for flagship plans, even though their flanker brands and regional competitors run on the exact same towers. Koodo, Public Mobile, and Fizz offer much lower monthly rates in while still giving you solid LTE or 5G speeds across most Canadian cities. Freedom Mobile has also expanded its nationwide network, making it a strong contender if you live within its primary coverage zones.",
+        "body": "The Big Three carriers charge a steep premium for flagship plans, even though their flanker brands and regional competitors run on the exact same towers. Koodo, Public Mobile, and Fizz offer much lower monthly rates in Canada while still giving you solid LTE or 5G speeds across most Canadian cities. Freedom Mobile has also expanded its nationwide network, making it a strong contender if you live within its primary coverage zones.",
         "bullets": [
           "Check coverage maps for your home, workplace, and cottage or rural routes before porting your number.",
           "Compare BYOD (Bring Your Own Device) plans from Koodo, Public Mobile, Fizz, and Freedom Mobile side by side.",
@@ -2157,7 +2157,7 @@
         "heading": "Break the Two-Year Hardware Cycle"
       },
       {
-        "body": "Moving to a cheaper carrier in Canada takes less than 15 minutes thanks to number portability rules. Keep your old SIM active until the transfer text arrives so you do not lose access to two-factor authentication codes from your bank or CRA My Account. Once the port completes, your previous carrier automatically cancels the line and mails or emails your final cheque or bill balance.",
+        "body": "Moving to a cheaper carrier in Canada takes less than 15 minutes thanks to number portability rules. Keep your old SIM active until the transfer text arrives so you do not lose access to two-factor authentication codes from your bank or CRA My Account. Once the port completes, your previous carrier automatically cancels the line and mails or emails your final bill or refund cheque.",
         "bullets": [
           "Confirm your current account number and ensure your old SIM stays in your phone until you approve the port-out SMS.",
           "Download your past invoices or verify there is no remaining device balance before initiating the switch.",
@@ -2177,7 +2177,7 @@
   },
   {
     "category": "Car & Commute",
-    "excerpt": "Canada's federal public transit tax credit is long gone, yet commuters still leave hundreds of on the table through overlooked employer perks and regional fare caps. Here is how CRA rules actually treat workplace transit subsidies and how to lower your monthly commute bill.",
+    "excerpt": "Canada's federal public transit tax credit is long gone, yet commuters still leave hundreds of dollars on the table through overlooked employer perks and regional fare caps. Here is how CRA rules actually treat workplace transit subsidies and how to lower your monthly commute bill.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -2209,7 +2209,7 @@
       }
     ],
     "slug": "transit-pass-tax-employer-perks-canada",
-    "takeaway": "Even without a federal tax credit, combining employer bulk discounts with smart fare-capping audits keeps hundreds of in your pocket each year.",
+    "takeaway": "Even without a federal tax credit, combining employer bulk discounts with smart fare-capping audits keeps hundreds of dollars in your pocket each year.",
     "title": "Making Sense of Transit Passes, Employer Perks, and the CRA",
     "id": 54,
     "date": "2026-10-18",
@@ -2252,7 +2252,7 @@
     ],
     "slug": "backyard-composting-cold-climates-canada",
     "takeaway": "Pair every winter bucket of frozen kitchen scraps with stored dry leaves, and your composter will rebound cleanly as soon as the snow melts.",
-    "title": "Backyard Composting Through a Canadian Winter",
+    "title": "Winter Backyard Composting Without Turning Your Bin Into a Frozen Stink Bomb",
     "id": 55,
     "date": "2026-09-28",
     "photoUrl": "assets/hero-canada.jpg",
@@ -2337,7 +2337,7 @@
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Home internet bills quietly jump once your introductory 12- or 24-month promotion expires. A quick annual routine before your renewal date can lock in substantial savings in without switching providers—or help you pivot smoothly to an independent reseller.",
+    "excerpt": "Home internet bills quietly jump once your introductory 12- or 24-month promotion expires. A quick annual routine before your renewal date can lock in substantial savings without switching providers—or help you pivot smoothly to an independent reseller.",
     "readTime": "2 min read",
     "sections": [
       {
@@ -2477,7 +2477,7 @@
         "bullets": [
           "Install a marine deep-cycle battery backup pump in the same pit if your basement is finished or stores valuables.",
           "Consider a municipal-water-powered backup pump as a zero-battery option if you live in an urban centre with reliable city water pressure.",
-          "Place a battery-operated audible water-leak alarm—about 20 at most hardware stores—beside the pit lid for early warning."
+          "Place a battery-operated audible water-leak alarm—about $20 at most hardware stores—beside the pit lid for early warning."
         ],
         "heading": "Prepare Backup Power for Winter Storms"
       }
@@ -2525,7 +2525,7 @@
       }
     ],
     "slug": "bulk-coffee-and-olive-oil-storage",
-    "takeaway": "Cool, dark, airtight portioning ensures bulk coffee and multi-litre olive oil taste fresh enough to justify every spent at the warehouse.",
+    "takeaway": "Cool, dark, airtight portioning ensures bulk coffee and multi-litre olive oil taste fresh enough to justify every dollar spent at the warehouse.",
     "title": "How to Store Bulk Coffee and Olive Oil So Nothing Goes Stale",
     "id": 62,
     "date": "2026-11-25",
@@ -2550,7 +2550,7 @@
       {
         "body": "A 15% bundle discount sounds appealing, yet one insurer's discounted total can still cost more than splitting your policies across two cheaper companies. Request a full quote breakdown from at least one direct insurer and one independent broker before committing. Also review optional add-ons—like roadside assistance, rental car coverage, or identity theft protection—to make sure you are not paying twice through a credit card or Costco Canada membership.",
         "bullets": [
-          "Compare the bundled annual total in against the sum of the best standalone home and auto quotes.",
+          "Compare the bundled annual total in CAD against the sum of the best standalone home and auto quotes.",
           "Strip out duplicate roadside assistance or glass coverage already included with your premium credit card or auto club.",
           "Raise deductibles from $500 to $1,000 only if your emergency fund comfortably covers the difference."
         ],
@@ -2581,7 +2581,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Standard microSD cards bought on sale for a phone or camera are not built for continuous loop recording in -25 °C Canadian winters. Extreme cold slows flash memory write speeds and accelerates wear, causing silent recording gaps right when icy intersections get risky. High-endurance cards rated for dashcam duty and wide temperature ranges cost only a few more and hold up reliably through freeze-thaw cycles.",
+        "body": "Standard microSD cards bought on sale for a phone or camera are not built for continuous loop recording in -25 °C Canadian winters. Extreme cold slows flash memory write speeds and accelerates wear, causing silent recording gaps right when icy intersections get risky. High-endurance cards rated for dashcam duty and wide temperature ranges cost only a few dollars more and hold up reliably through freeze-thaw cycles.",
         "bullets": [
           "Buy a dedicated high-endurance microSD card explicitly rated down to at least -25 °C rather than standard consumer memory cards.",
           "Check the manufacturer's dashcam warranty exclusions, as many brands void support if non-endurance cards corrupt footage.",
@@ -2636,7 +2636,7 @@
         "bullets": [
           "Fill the ceramic crock between one-half and two-thirds full for optimal thermal efficiency.",
           "Use the Low setting whenever your schedule allows, as High simply reaches the simmer point faster using the same peak wattage.",
-          "Portion leftover stews or pulled pork into flat freezer bags to save both stove energy and future on takeout."
+          "Portion leftover stews or pulled pork into flat freezer bags to save both stove energy and future spending on takeout."
         ],
         "heading": "Match Batch Size to Your Cooker Capacity"
       },
@@ -2652,7 +2652,7 @@
     ],
     "slug": "energy-efficient-slow-cooker-habits",
     "takeaway": "Keep the lid closed, fill the pot at least halfway, and schedule long simmers during off-peak hydro hours for effortless savings.",
-    "title": "Energy-Efficient Slow Cooker Habits That Cut Hydro Costs",
+    "title": "Slow Cooker vs. Oven: Cutting Winter Hydro Costs While Meal Prepping",
     "id": 65,
     "date": "2026-09-26",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
@@ -2665,7 +2665,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Heat recovery ventilators (HRVs) swap stale, humid indoor air for fresh outdoor air while reclaiming up to 80 percent of the heat. Energy recovery ventilators (ERVs) transfer heat plus a portion of moisture, making them helpful in dry winter regions or homes with low occupancy.",
+        "body": "An HRV (Heat Recovery Ventilator) transfers heat between outgoing stale air and incoming fresh air, making it ideal for tight, humid Canadian homes. An ERV (Energy Recovery Ventilator) also transfers a portion of moisture, helping prevent overly dry air in arid prairie winters.",
         "bullets": [
           "Check the nameplate on your basement unit—HRVs feature a condensate drain hose at the bottom, whereas most residential ERVs do not.",
           "Use an HRV aggressively when windows fog up or steam lingers after showers, since it excels at exhausting winter humidity."
@@ -2673,10 +2673,10 @@
         "heading": "Understand Whether You Have an HRV or an ERV"
       },
       {
-        "body": "Leaving a wall humidistat set to 45 percent during a -25°C cold snap invites heavy condensation and frost along window frames. Lowering your indoor relative humidity target as the mercury falls protects drywall and sills from winter mould.",
+        "body": "Dial the wall humidistat down as outdoor temperatures fall: aim for 35%–40% indoor relative humidity between 0°C and -10°C, and step down to 20%–25% during -20°C deep freezes so window glass stays dry.",
         "bullets": [
           "Set your HRV wall control to maintain 35 to 40 percent indoor humidity when outdoor temperatures hover around 0°C to -10°C.",
-          "Dial the humidity target down to 25 to 30 percent whenever overnight lows plunge past -20°C.",
+          "Dial the humidity target down to 20 to 25 percent whenever overnight lows plunge past -20°C.",
           "Choose the intermittent 20/40 setting (20 minutes fresh air, 40 minutes standby or recirculation) if continuous ventilation makes bedrooms feel too dry."
         ],
         "heading": "Adjust Humidity Targets as Outdoor Temperatures Drop"
@@ -2743,7 +2743,7 @@
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Shopping on US websites with a standard Canadian credit card quietly adds a 2.5% foreign exchange markup to every purchase. Switching to a no-FX-fee card and dodging checkout currency traps keeps more in your pocket.",
+    "excerpt": "Shopping on US websites with a standard Canadian credit card quietly adds a 2.5% foreign exchange markup to every purchase. Switching to a no-FX-fee card and dodging checkout currency traps keeps more money in your pocket.",
     "readTime": "2 min read",
     "sections": [
       {
@@ -2829,7 +2829,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "Canadian municipalities spread calcium chloride and rock salt generously on sidewalks, leaving chalky white rings on leather boots and wool trouser hems. Plain water merely spreads these alkaline mineral crystals around instead of dissolving them cleanly. A mild acid solution neutralizes the salt residue safely without bleaching dark fabrics.",
+        "body": "Salt stains need a mild acid to dissolve calcium chloride crystals. Spray a 1:1 mix of white vinegar and warm water onto the white crust, wait five minutes, agitate gently with a soft brush, and blot dry with a clean towel.",
         "bullets": [
           "Mix equal parts white vinegar and cool water in a small bowl or spray bottle.",
           "Dab salt-stained suede or leather gently with a damp microfibre cloth and let it air-dry away from floor vents."
@@ -2837,7 +2837,7 @@
         "heading": "Neutralize White Winter Road Salt Rings"
       },
       {
-        "body": "Coffee contains natural tannins that bind rapidly to cotton and linen fibres when exposed to heat. Reaching for hot water or tossing a splashed shirt straight into the dryer will lock the brown ring in permanently. Cold water flushing paired with a gentle surfactant lifts the pigment before it oxidizes.",
+        "body": "Tannin stains set permanently with heat, so flush coffee spills immediately with cold water from the back of the fabric. Work in a few drops of blue dish soap, and dab 3% hydrogen peroxide on stubborn shadows on white cotton.",
         "bullets": [
           "Blot fresh spills immediately with a dry paper towel without rubbing the liquid deeper into the weave.",
           "Flush the stain from the back of the fabric under a cold tap to push coffee grounds and pigment outward.",
@@ -2846,7 +2846,7 @@
         "heading": "Lift Tannin-Based Coffee Spills Before They Set"
       },
       {
-        "body": "Cooking oils and salad dressings are hydrophobic, meaning plain water beads right off them and leaves a dark blotch behind. Breaking up grease requires surfactants—molecules with one end that grabs oil and another that rinses away in water. Absorbing excess surface oil first makes the detergent work far more effectively.",
+        "body": "For cooking grease, dust the fresh spot with cornstarch or baking soda for 20 minutes to draw out the oil. Brush the powder away, then massage liquid dish soap directly into the fibres before rinsing in warm water.",
         "bullets": [
           "Sprinkle baking soda or cornstarch onto fresh grease spots and wait fifteen minutes to draw out liquid oil.",
           "Brush off the powder and massage two drops of clear dish soap directly into the dry stain.",
@@ -2883,7 +2883,7 @@
         "bullets": [
           "Store four litres of drinking water per person per day for three full days—two litres for hydration and two for basic washing—plus extra for pets.",
           "Keep a bin of high-energy, no-cook staples such as peanut butter, canned beans, crackers, trail mix, and a sturdy manual can opener.",
-          "Tuck 150 to 300 in small bills inside your kit so you can still buy fuel or groceries if Interac and credit networks drop."
+          "Tuck $150 to $300 in small bills inside your kit so you can still buy fuel or groceries if Interac and credit networks drop."
         ],
         "heading": "Stock Water, No-Cook Food, and Emergency Cash"
       },
@@ -2908,7 +2908,7 @@
   },
   {
     "category": "Costco & Groceries",
-    "excerpt": "Many shoppers walk straight past Costco Canada's optical centre and pharmacy counter, overlooking some of the highest-value services in the building. Knowing how dispensing fees, eyewear pricing, and Kirkland health staples work can save hundreds of a year.",
+    "excerpt": "Many shoppers walk straight past Costco Canada's optical centre and pharmacy counter, overlooking some of the highest-value services in the building. Knowing how dispensing fees, eyewear pricing, and Kirkland health staples work can save hundreds of dollars a year.",
     "readTime": "2 min read",
     "sections": [
       {
@@ -2950,13 +2950,13 @@
   },
   {
     "category": "Finance & Taxes",
-    "excerpt": "Cashback apps like Rakuten.ca and Checkout 51 put real back into your budget on everyday online and grocery spending. A few simple habits ensure your clicks and receipts actually track and pay out instead of getting rejected.",
+    "excerpt": "Cashback apps like Rakuten.ca and Checkout 51 put real cash back into your budget on everyday online and grocery spending. A few simple habits ensure your clicks and receipts actually track and pay out instead of getting rejected.",
     "readTime": "3 min read",
     "sections": [
       {
         "body": "Rakuten.ca earns affiliate commissions from hundreds of Canadian and international stores and splits a percentage back with you via cheque, PayPal, or American Express Membership Rewards points. Checkout 51 focuses primarily on grocery and household items, letting you upload photos of supermarket, pharmacy, or Costco Canada receipts to claim weekly offers until you hit the $20 cash-out threshold. Used together, they cover both planned online purchases and weekly fridge refills without changing where you shop.",
         "bullets": [
-          "Verify you are shopping on Rakuten.ca rather than the US site so your cashback tracks in for Canadian retailers.",
+          "Verify you are shopping on Rakuten.ca rather than the US site so your cashback tracks in CAD for Canadian retailers.",
           "Browse Checkout 51 offers before writing your grocery list so you only claim rebates on items you genuinely buy.",
           "Keep your paper or digital grocery receipts flat and well-lit when snapping photos within the weekly offer window."
         ],
@@ -3034,11 +3034,11 @@
   },
   {
     "category": "Everyday Living",
-    "excerpt": "A broken slider or separated zipper track does not mean you need to spend hundreds of on a new parka. Most coat zipper failures take ten minutes and a pair of pliers to repair at home.",
+    "excerpt": "A broken slider or separated zipper track does not mean you need to spend hundreds of dollars on a new parka. Most coat zipper failures take ten minutes and a pair of pliers to repair at home.",
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "When a winter coat zipper splits open behind the pull, the metal teeth are rarely broken. Instead, the U-shaped slider has gradually stretched open from years of tugging against thick layers, preventing the teeth from interlocking tightly. Gently tightening the slider restores full tension in under two minutes.",
+        "body": "When zipper teeth separate behind the slider, gently crimp the back top-and-bottom plates of the metal slider by 0.5 mm using needle-nose pliers until the track locks cleanly again.",
         "bullets": [
           "Pull the slider all the way down to the bottom box so both sides of the track can re-engage cleanly.",
           "Use needle-nose pliers to squeeze the back corners of the slider together by just half a millimetre at a time.",
@@ -3047,7 +3047,7 @@
         "heading": "Re-Align Separated Teeth and Tighten the Slider"
       },
       {
-        "body": "Salt grime and fabric snags often lock a zipper halfway up your chest right as you step out into a snowstorm. Reaching for wet oil attracts lint and stains jacket linings, making the jam worse over time. Dry lubricants and inexpensive replacement parts keep hardware gliding smoothly without mess.",
+        "body": "Rub a dry wax candle, beeswax block, or ordinary #2 pencil graphite along jammed teeth—never spray oil-based lubricants that stain parka fabric and attract winter grit.",
         "bullets": [
           "Rub a plain paraffin candle stub or a soft graphite pencil tip up and down dry metal or plastic teeth.",
           "Ease trapped lining fabric out backward gently instead of forcing the slider downward.",
@@ -3193,7 +3193,7 @@
   },
   {
     "category": "Car & Commute",
-    "excerpt": "Letting an empty car idle for twenty minutes in the driveway wastes fuel, adds engine wear, and barely warms the cabin compared with gentle driving. A smarter combination of block heaters, seat warmers, and short warm-ups gets you comfortable faster for fewer at the pump.",
+    "excerpt": "Letting an empty car idle for twenty minutes in the driveway wastes fuel, adds engine wear, and barely warms the cabin compared with gentle driving. A smarter combination of block heaters, seat warmers, and short warm-ups gets you comfortable faster for less at the pump.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -3451,14 +3451,14 @@
         "bullets": [
           "Record benchmark prices per 100 grams or per litre beside staples like cheese, oats, and chicken thighs.",
           "Replace rigid vegetable names with flexible placeholders such as '2 seasonal greens' or '1 roasting veg on sale'.",
-          "Review grocery receipts once a month to trim repeat snacks that quietly add 40 to 60 to your bill."
+          "Review grocery receipts once a month to trim repeat snacks that quietly add $40 to $60 to your bill."
         ],
         "heading": "Track Unit Prices and Seasonal Swaps Right on the List"
       }
     ],
     "slug": "smart-grocery-list-templates-canada",
     "takeaway": "An aisle-ordered template split into weekly fresh items and bulk restocks turns grocery shopping into a fast, budget-friendly habit.",
-    "title": "Smart Grocery List Templates That Trim Your Weekly Bill",
+    "title": "The Two-Tab Grocery List That Stops Double-Buying at Costco and No Frills",
     "id": 85,
     "date": "2026-09-22",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/960px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
@@ -3474,7 +3474,7 @@
         "body": "Passive vertical peg racks let air circulate inside damp daily boots without consuming electricity, while active convection dryers push gentle warm air deep into soaked ski or snow-clearing liners. Excess heat damages waterproof membranes and melts glue, so gentle airflow always beats high wattage.",
         "bullets": [
           "Choose an inverted cedar or powder-coated metal boot rack for everyday commutes when boots only gather light snow or slush.",
-          "Use a fan-forced convection boot dryer—usually 35 to 40 at Costco Canada or Canadian Tire—that warms air around 37°C to 40°C to dry soaked boots overnight safely.",
+          "Use a fan-forced convection boot dryer—usually $35 to $40 at Costco Canada or Canadian Tire—that warms air around 37°C to 40°C to dry soaked boots overnight safely.",
           "Pull out removable felt liners and foam insoles every evening so moisture does not stay trapped between the liner and rubber shell."
         ],
         "heading": "Match the Drying Method to Your Household's Footwear"
@@ -3584,7 +3584,7 @@
   },
   {
     "category": "Car & Commute",
-    "excerpt": "When July humidity hits and your vents blow lukewarm air, grabbing an off-the-shelf recharge canister looks tempting—until it masks a bigger leak. Running a few simple checks first saves wasted and keeps your compressor healthy.",
+    "excerpt": "When July humidity hits and your vents blow lukewarm air, grabbing an off-the-shelf recharge canister looks tempting—until it masks a bigger leak. Running a few simple checks first saves wasted money and keeps your compressor healthy.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -3599,7 +3599,7 @@
       {
         "body": "Plenty of weak AC complaints stem from blocked airflow rather than missing refrigerant. A cabin air filter choked with winter road dust, pollen, and pine needles starves the blower motor so cold air barely trickles from the dash vents. Meanwhile, leaves, salt crust, and bugs packed against the front AC condenser prevent heat from dissipating properly when idling in stop-and-go city traffic.",
         "bullets": [
-          "Pull and inspect your glovebox cabin air filter every spring, replacing it for around 25 if grey or matted with debris.",
+          "Pull and inspect your glovebox cabin air filter every spring, replacing it for around $25 if grey or matted with debris.",
           "Gently rinse road salt and bugs off the front grille condenser fins with a garden hose—never a high-pressure wand.",
           "Test cooling performance at highway speed versus idle; poor idle cooling often points to a failing cooling fan rather than low gas."
         ],
@@ -3659,7 +3659,7 @@
     ],
     "slug": "quiet-morning-routines-everyday-living",
     "takeaway": "Keep screens out of the bedroom and build your morning around light, hydration, and one realistic five-minute anchor habit.",
-    "title": "Designing a Quiet Morning Routine for Darker Winter Days",
+    "title": "How to Actually Wake Up at 6:30 a.m. in Pitch-Black Canadian Winters",
     "id": 90,
     "date": "2026-09-21",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Bennet_shoveling_snow.jpg/960px-Michael_Bennet_shoveling_snow.jpg",
@@ -3928,7 +3928,7 @@
         "heading": "Create an \"Eat First\" Clear Bin at Eye Level"
       },
       {
-        "body": "Not every shelf in a refrigerator shares the same temperature or airflow, and putting delicate items in the wrong spot cuts their shelf life in half. Matching each food group to its ideal microclimate keeps bulk Costco produce crisp far longer.",
+        "body": "Place raw meat and dairy on the coldest bottom shelf (1–2°C), keep condiments in the warmest door bins, store leafy greens in the high-humidity crisper drawer, and isolate ethylene-producing apples or pears in the low-humidity drawer.",
         "bullets": [
           "Store raw meat, poultry, and fish on a rimmed tray on the coldest bottom shelf so drips can never contaminate produce.",
           "Keep milk, yogurt, and eggs on the stable middle shelves rather than the warm fridge door, reserving the door for condiments.",
@@ -3976,7 +3976,7 @@
           "Confirm your exact after-tax shortfall if EI only covers a portion of your regular monthly household budget.",
           "Review whether your workplace health or dental benefits end immediately upon layoff so you account for out-of-pocket costs."
         ],
-        "heading": "Factor In Real-World Canadian Safety Nets Realisticly"
+        "heading": "Factor In Real-World Canadian Safety Nets Realistically"
       },
       {
         "body": "Your emergency fund belongs somewhere boring, liquid, and protected by CDIC deposit insurance—never in volatile stocks or locked-in multi-year GICs you cannot cash out in a pinch. A high-interest savings account (HISA) or high-yield chequing account lets you transfer cash in minutes when a pipe bursts in January. If you have unused TFSA contribution room that you are not using for long-term investments, sheltering your HISA inside a TFSA keeps the interest completely free from CRA tax; otherwise, use a competitive non-registered HISA and keep your TFSA room for growth assets.",
@@ -3990,7 +3990,7 @@
     ],
     "slug": "emergency-fund-sizing-canada",
     "takeaway": "Sizing your emergency fund around three to six months of bare-bones living expenses and keeping it in a liquid, CDIC-insured HISA keeps a job loss or furnace failure from becoming high-interest debt.",
-    "title": "How to Size and Store Your Emergency Fund in Canada",
+    "title": "Sizing a Canadian Emergency Fund Around EI Waiting Periods and CDIC Limits",
     "id": 98,
     "date": "2026-10-29",
     "photoUrl": "",
@@ -4054,7 +4054,7 @@
         "heading": "Spring Thaw and Summer Exterior Checks"
       },
       {
-        "body": "Preparation before the first hard frost saves thousands of in burst pipes and wasted heating fuel. Sealing drafts and servicing heating equipment in September or October ensures everything runs efficiently when temperatures plunge. Never skip exterior plumbing shutdowns once overnight forecasts dip near freezing.",
+        "body": "Preparation before the first hard frost saves thousands of dollars in burst pipes and wasted heating fuel. Sealing drafts and servicing heating equipment in September or October ensures everything runs efficiently when temperatures plunge. Never skip exterior plumbing shutdowns once overnight forecasts dip near freezing.",
         "bullets": [
           "Shut off indoor isolation valves for exterior hose bibs, then open outdoor taps to drain trapped water.",
           "Swap in a clean furnace filter, book annual heating inspections if due, and clean out lint along the full dryer vent duct.",
@@ -4074,7 +4074,7 @@
     ],
     "slug": "annual-home-maintenance-calendar-canada",
     "takeaway": "Bundle home upkeep into three seasonal checklists—spring drainage, autumn freeze-proofing, and winter safety—to prevent expensive emergencies.",
-    "title": "A Season-by-Season Canadian Home Maintenance Calendar",
+    "title": "The 4-Season Canadian Home Checklist: Stop $5,000 Repairs Before They Start",
     "id": 100,
     "date": "2026-09-19",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shovelling_Snow%2C_USAF.jpg/960px-Shovelling_Snow%2C_USAF.jpg",
