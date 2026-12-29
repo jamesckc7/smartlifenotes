@@ -2,6 +2,73 @@
   {
     "category": "Finance & Taxes",
     "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #123 PLAYBOOK",
+      "steps": [
+        "Check Jan 1 Paystub",
+        "Verify CPP2 & EI",
+        "Update Form TD1"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #123",
+      "specs": [
+        {
+          "label": "2027 CPP / CPP2",
+          "val": "$4,209 + $428 Max"
+        },
+        {
+          "label": "2027 EI Max (ROC)",
+          "val": "$1,161.12 @ 1.64%"
+        },
+        {
+          "label": "2027 Federal BPA",
+          "val": "$16,879 (14% Base)"
+        }
+      ]
+    },
+    "excerpt": "Statutory payroll deductions reset every January, but 2027 brings a rare mix: a lower 5.75% tier-one CPP rate alongside higher YMPE, CPP2, and EI ceilings. Check your first January paystub before assuming your net pay math stayed the same.",
+    "id": 123,
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Why Your First January 2027 Paycheque Shifts",
+        "body": "If you maxed out Canada Pension Plan or Employment Insurance deductions in late 2026, your first January 2027 paycheque will feel smaller right away. Every calendar year resets cumulative payroll ceilings to zero, regardless of whether your salary changed. January 1, 2027 is unusual because Ottawa lowered the tier-one CPP contribution rate from 5.95% to 5.75%, yet lifted the Year's Maximum Pensionable Earnings (YMPE) from $74,600 to $76,700. Add 2.6% inflation indexation on federal tax brackets and a slightly higher EI rate outside Quebec, and a $75,000 earner sees a noticeably different net deposit than twelve months ago.",
+        "bullets": [
+          "Compare your first January 2027 paystub line by line against your January 2026 stub, not your December 2026 stub, which likely omitted maxed-out CPP and EI lines.",
+          "Note that federal income tax brackets shift upward by 2.6% for 2027, starting at 14% on the first $60,044 of taxable income and lifting the full Basic Personal Amount to $16,879.",
+          "Check provincial tax changes separately because provinces apply their own indexation formulas rather than copying Ottawa's 2.6% adjustment."
+        ]
+      },
+      {
+        "heading": "CPP, CPP2, and EI Ceilings for 2027 Earners",
+        "body": "Higher-income earners face two separate pension tiers again in 2027. Standard CPP applies at 5.75% on earnings between the unchanged $3,500 basic exemption and the $76,700 YMPE, capping annual employee deductions at $4,209.00 (slightly below 2026's $4,230.45 cap because of the rate cut). Once your year-to-date gross pay crosses $76,700, second-tier CPP2 kicks in at 4.00% up to the $87,400 Year's Additional Maximum Pensionable Earnings (YAMPE), adding up to $428.00 for a combined employee ceiling of $4,637.00. On the EI side, rates outside Quebec rise from 1.63% to 1.64% on Maximum Insurable Earnings of $70,800, setting the annual employee maximum at $1,161.12 (or $913.32 at 1.29% in Quebec).",
+        "bullets": [
+          "Self-employed Canadians pay both halves on their T1 return: up to $8,418.00 for tier-one CPP plus $856.00 for CPP2 if net business income reaches $87,400.",
+          "Budget for CPP2 withholding between $76,700 and $87,400: your pension deduction only drops from 5.75% to 4.00% at the first ceiling, delaying your full CPP-free pay bump until $87,400.",
+          "Run your gross salary and province through the CRA's Payroll Deductions Online Calculator (PDOC) for 2027 rather than relying on last year's spreadsheet percentages."
+        ]
+      },
+      {
+        "heading": "Five-Minute Paystub and TD1 Audit Before February",
+        "body": "Payroll software updates occasionally lag during the first week of January, especially at smaller Canadian employers running manual batches against CRA Guide T4032. Catching a stale 2026 tax table or forgotten personal credit early saves an ugly reconciliation surprise next spring. If you added a dependant, started paying eligible tuition, or switched from one full-time job to two part-time jobs mid-2026, your employer is still withholding based on the old TD1 sitting in HR's folder. Submitting updated federal and provincial TD1 forms fixes per-paycheque cash flow immediately instead of lending the CRA interest-free money until April 2028.",
+        "bullets": [
+          "Confirm your HR or payroll portal applied the 2027 federal Basic Personal Amount ($16,879) and $1,540 Canada Employment Amount on pay run one.",
+          "File a fresh Form TD1 and provincial TD1 if you hold two simultaneous jobs so only one employer claims the $16,879 basic exemption and you avoid an unexpected tax bill.",
+          "If you switched jobs mid-year during 2026 or plan to in 2027, remember each new employer restarts CPP and EI from $0, and excess withholdings come back only when you file your T1 return."
+        ]
+      }
+    ],
+    "takeaway": "Don't eyeball your first January 2027 paycheque against December's net deposit. Verify the 5.75% CPP rate, $70,800 EI cap, and 2.6% indexed federal brackets in CRA PDOC, and refresh your TD1 if your household credits or job count changed.",
+    "title": "January 1, 2027 CRA Paycheque Reset: New CPP, CPP2, EI Caps, and 2.6% Indexed Brackets",
+    "slug": "january-1-2027-cra-paycheque-reset-cpp2-ei-brackets-123",
+    "date": "2026-12-29",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
+    "category": "Finance & Taxes",
+    "diagram1": {
       "header": "FINANCE & TAXES | NOTE #122 PLAYBOOK",
       "steps": [
         "Price Missed Deals",
