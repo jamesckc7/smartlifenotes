@@ -1,5 +1,72 @@
 [
   {
+    "id": 124,
+    "date": "2026-12-30",
+    "category": "Car & Commute",
+    "title": "ICBC 2027 Autoplan Renewal: Claiming Low-Kilometre Discounts Under the Basic Rate Freeze",
+    "slug": "icbc-2027-autoplan-renewal-low-kilometre-discount-124",
+    "readTime": "4 min read",
+    "excerpt": "British Columbia extended the ICBC Basic rate freeze through March 31, 2028, yet total Autoplan bills still shift with optional coverage and annual distance. Submit a valid odometer photo within seven days of your renewal date to start tracking toward 10% to 15% savings.",
+    "diagram1": {
+      "header": "CAR & COMMUTE | NOTE #124 PLAYBOOK",
+      "steps": [
+        "Snap Odometer Photo",
+        "Hit ±7-Day Window",
+        "Check Optional Tier"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #124",
+      "specs": [
+        {
+          "label": "Basic Freeze",
+          "val": "To March 31, 2028"
+        },
+        {
+          "label": "< 5,000 km / yr",
+          "val": "10% Basic + Opt."
+        },
+        {
+          "label": "< 15,000 km / yr",
+          "val": "10%–15% Optional"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "What the Extended Basic Rate Freeze Actually Covers",
+        "body": "In December 2026, the provincial government directed the B.C. Utilities Commission to keep ICBC Basic Autoplan rates flat through March 31, 2028. That protects your mandatory base policy from general rate hikes, though your renewal total can still climb if you move territories, switch rate classes from pleasure to commuting, or carry optional collision and comprehensive coverage. ICBC also prices policies using your individual driver factor—set around a 1.000 baseline—and blends multi-driver households at 75% of the principal driver's factor plus 25% of the highest-risk listed driver. Checking those inputs before you renew matters far more than assuming a frozen basic rate means an identical bill.",
+        "bullets": [
+          "Open your renewal notice up to 44 days before expiry—renewing early keeps your exact expiry date intact while giving you time to compare optional coverage.",
+          "Audit listed drivers every year: removing a household member who moved out or bought their own car eliminates any 25% high-risk factor drag.",
+          "Confirm your vehicle use class matches real habits, since switching from long commutes to remote work or transit changes how your rate class prices risk."
+        ]
+      },
+      {
+        "heading": "How ICBC Distance Discounts Work at 5,000 and 15,000 Kilometres",
+        "body": "Drivers who keep their annual kilometres low leave real money on the table when they skip the odometer prompt. On an eligible 12-month Autoplan policy, driving under 15,000 kilometres in a year earns a sliding 10% to 15% discount on select ICBC Optional coverages, including Collision, Comprehensive, Specified Perils, and Extension Third-Party Liability. Drop below 5,000 kilometres over that full policy year and you also qualify for a 10% discount on Basic coverage on top of the optional tier. Motorcycles, RVs, collector vehicles, and short-term policies are excluded because their rate formulas already price in seasonal or limited road use.",
+        "bullets": [
+          "Expect a one-year lag on your very first submission: ICBC calculates distance between two consecutive odometer readings taken 12 months apart.",
+          "Submit your reading even if you estimate 12,000 to 14,500 kilometres—winter weather or transit weeks often drop actual mileage below 15,000 km.",
+          "Keep both closing and opening odometer photos if you swap vehicles mid-term, because missing readings break the 12-month distance record."
+        ]
+      },
+      {
+        "heading": "Avoiding the Seven-Day Odometer Rejection Trap",
+        "body": "Most rejected distance claims fail on timing or legibility rather than mileage. Your odometer proof must be dated within seven days before or seven days after your policy purchase or renewal effective date—anything snapped three weeks early gets turned away. Eligible single-owner personal policies can complete the entire renewal online at icbc.com using the BC Services Card app or Interac verification, uploading the dashboard photo straight from your phone. Because B.C. stopped issuing licence plate decals, save a printed copy of your paid Autoplan papers in the glovebox right away.",
+        "bullets": [
+          "Take a crisp, glare-free photo showing the full working digital or mechanical odometer alongside the date metadata, or keep a dated mechanic work order.",
+          "Verify your BC Services Card app login a few days before your 44-day renewal window closes so identity checks never force a last-minute broker rush.",
+          "Compare private optional quotes from providers like BCAA alongside ICBC's optional discount before finalizing Collision and Comprehensive deductibles."
+        ]
+      }
+    ],
+    "takeaway": "Verify your listed drivers and rate class up to 44 days before expiry, then snap a clear odometer photo within seven days of your renewal date so next year's Autoplan bill captures ICBC's 10% to 15% low-kilometre discounts.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "category": "Finance & Taxes",
     "diagram1": {
       "header": "FINANCE & TAXES | NOTE #123 PLAYBOOK",
