@@ -1,5 +1,72 @@
 [
   {
+    "id": 125,
+    "date": "2026-12-31",
+    "category": "Winter & Home",
+    "title": "BC Hydro Tiered vs. Flat Rate in 2027: Exact 1,115 kWh Break-Even Math",
+    "slug": "bc-hydro-tiered-vs-flat-rate-2027-break-even-math-125",
+    "readTime": "4 min read",
+    "excerpt": "After BC Hydro's 3.75% rate adjustment, homes with electric heat or overnight EV charging quickly cross into 14.08-cent Step 2 power. Run your 12-month smart-meter numbers against the 1,115 kWh monthly break-even mark before switching to the 12.70-cent Flat Rate.",
+    "diagram1": {
+      "header": "WINTER & HOME | NOTE #125 PLAYBOOK",
+      "steps": [
+        "Pull 12-Month kWh",
+        "Test 1,115 kWh Line",
+        "Check TOD Add-On"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #125",
+      "specs": [
+        {
+          "label": "Tier 1 / Tier 2",
+          "val": "11.87c / 14.08c kWh"
+        },
+        {
+          "label": "Flat Rate (1151)",
+          "val": "12.70c/kWh All Use"
+        },
+        {
+          "label": "Monthly Break-Even",
+          "val": "~1,115 kWh / Month"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How BC Hydro's 11.87c Step 1 and 14.08c Step 2 Add Up",
+        "body": "Most British Columbia households sit on BC Hydro's default Residential Tiered Rate (Rate Schedule 1101) without checking whether Step 2 pricing is inflating their winter bills. Following BC Hydro's 3.75% rate adjustment on April 1, 2026, Step 1 power costs 11.87 cents per kWh up to roughly 22.19 kWh per day (about 675 kWh per month, or 1,350 kWh across a standard two-month cycle). Every kilowatt-hour past that threshold jumps to 14.08 cents per kWh, alongside a basic daily charge of 23.44 cents. That gap matters in winter. Condos or gas-heated homes running 500 to 800 kWh a month benefit from that cheaper Step 1 block, while baseboard-heated houses and EV driveways blow past 1,350 kWh before week three of a cold billing cycle.",
+        "bullets": [
+          "Open your last six bills in MyHydro instead of checking only January, since one cold snap can skew a single two-month cycle well above your annual average.",
+          "Separate winter electric space heating from year-round loads like hot-water tanks, heat pump water heaters, and Level 2 EV chargers.",
+          "Remember BC Hydro calculates the Step 1 allowance daily (22.1918 kWh/day), so shorter 58-day billing periods hit Step 2 sooner than 62-day cycles."
+        ]
+      },
+      {
+        "heading": "Why 1,115 kWh a Month Is the Flat-Rate Tipping Point",
+        "body": "BC Hydro's optional Flat Rate (Rate Schedule 1151) removes the two-step ladder altogether, charging 12.70 cents per kWh on every kilowatt-hour with a 25.00-cent daily basic charge. Because 12.70 cents costs 0.83 cents more than Step 1 on your first 675 kWh each month (plus 1.56 cents per day on the basic charge), you start roughly $6.08 behind every month before Step 2 savings kick in. Past 675 kWh, the Flat Rate saves 1.38 cents per kWh compared with 14.08-cent Step 2 billing. Dividing that $6.08 head start by 1.38 cents puts the exact break-even point near 1,115 kWh per month, or about 2,230 kWh on a two-month statement.",
+        "bullets": [
+          "Stay on Tiered billing if your 12-month average sits below 1,115 kWh per month, because cheap summer months will usually outweigh two pricey winter bills.",
+          "Consider switching to the Flat Rate if your household regularly clears 1,400 to 2,200 kWh per month year-round, a typical profile for electric furnaces or daily EV commuting.",
+          "Run BC Hydro's built-in Rate Estimator inside your MyHydro account so it replays your actual past smart-meter intervals against both schedules before you switch."
+        ]
+      },
+      {
+        "heading": "Stacking Rate Selection With Time-of-Day Smart-Meter Data",
+        "body": "Choosing between Tiered and Flat is only half the equation because BC Hydro lets residential accounts pair the optional Time-of-Day add-on with either base plan. That add-on trims 5 cents per kWh from 11 p.m. to 7 a.m. and adds a 5-cent surcharge during the 4 p.m. to 9 p.m. dinner peak, leaving other hours untouched. If you run electric baseboard heaters on manual thermostats all evening, Time-of-Day pricing can wipe out any Flat Rate advantage right away. By contrast, a home hitting 1,600 kWh a month with a scheduled overnight Level 2 EV charger and a steady heat pump often saves twice, lowering non-peak daytime power from 14.08 cents to 12.70 cents while dropping 300+ overnight kWh to 7.70 cents.",
+        "bullets": [
+          "Check your hourly MyHydro usage graph for a typical winter weekday between 4 p.m. and 9 p.m. before opting into Time-of-Day billing.",
+          "Program EV chargers, hot-water timers, and dishwasher delay starts for 11:05 p.m. so utility clock drift never triggers peak rates.",
+          "Revisit your Rate Estimator comparison once a year: switching between Tiered (1101) and Flat (1151) locks in for 12 months under BC Hydro's tariff, though the Time-of-Day add-on can be dropped before your next billing cycle."
+        ]
+      }
+    ],
+    "takeaway": "Download your 12-month MyHydro kWh history and test it against the 1,115 kWh monthly threshold: stay on Tiered rates below 1,115 kWh/month, move to the 12.70-cent Flat Rate only if year-round electric heat or EV charging keeps you well above it for the 12-month lock-in, and add Time-of-Day pricing when evening 4–9 p.m. loads are genuinely shiftable.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 124,
     "date": "2026-12-30",
     "category": "Car & Commute",
