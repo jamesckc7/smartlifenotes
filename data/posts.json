@@ -1,5 +1,72 @@
 [
   {
+    "id": 126,
+    "date": "2027-01-01",
+    "category": "Costco & Groceries",
+    "title": "2027 Costco Canada & Grocery Math: Beating the $602.83 Food Price Hike",
+    "slug": "2027-costco-canada-grocery-math-beating-602-hike-126",
+    "readTime": "4 min read",
+    "excerpt": "Canada's Food Price Report 2027 puts a family of four's annual food bill at $17,826.50, up $602.83 with meat and produce leading the climb. Separate Costco Canada's real 2027 rules from US YouTube clickbait and re-split your weekly cart before January fills your freezer.",
+    "diagram1": {
+      "header": "COSTCO & GROCERIES | NOTE #126 PLAYBOOK",
+      "steps": [
+        "Check Meat & Veg %",
+        "Skip US Rule Myths",
+        "Split Club & Grocer"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #126",
+      "specs": [
+        {
+          "label": "2027 Family Spend",
+          "val": "$17,826.50 (+$602.83)"
+        },
+        {
+          "label": "Top Hike Categories",
+          "val": "Meat 3-5%, Veg to 4.5%"
+        },
+        {
+          "label": "Costco Canada Fee",
+          "val": "$65 Gold / $130 Exec"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Where the $602.83 Grocery Increase Actually Hits in 2027",
+        "body": "According to the 17th edition of Canada's Food Price Report (2027) from Dalhousie University and partner Canadian universities, an average reference family of four is projected to spend up to $17,826.50 on food this year—roughly $602.83 more than last year, or about $50 extra per month. Headline food inflation is cooling to a 1.5% to 3.5% band (down from 3.92% in 2026), yet cumulative food prices still sit roughly 33% higher than in 2020. The catch is that increases are lopsided: meat is forecast up 3% to 5% and vegetables up 2.5% to 4.5%, while dairy and eggs (1% to 3%) and bakery items (0.5% to 2.5%) move much slower. Households in British Columbia, New Brunswick, and Newfoundland and Labrador are expected to see increases above the national average.",
+        "bullets": [
+          "Track your household's monthly meat and fresh vegetable spend first, since a 4% rise on beef, chicken, and greens takes a bigger bite out of your budget than bakery or pantry staples.",
+          "Shift winter produce toward frozen cauliflower, peas, and berries during January price spikes, checking the unit price per 100g on warehouse and grocery shelf tags.",
+          "If you live in B.C., New Brunswick, or Newfoundland and Labrador, pad your monthly grocery budget by roughly 1% above the national forecast."
+        ]
+      },
+      {
+        "heading": "Costco Canada Rules vs. Viral 2027 YouTube Myths",
+        "body": "Every January, Canadian YouTube and search feeds fill up with sensational 'New Costco Rules for 2027' clips that recycle American warehouse policy changes as if they apply north of the border. In Canada, standard annual fees remain $65 for Gold Star and $130 for Executive (plus applicable tax), with no surprise New Year's fee jump. Warehouse entrance scanners are active across Canada—meaning you scan either your physical membership card barcode or your digital Costco app QR code at the door—and non-member guests can enter only alongside an active cardholder. Payment rules also stay strictly Canadian: U.S. warehouses take Visa, whereas Costco Canada warehouses accept Mastercard, Canadian Interac debit, cash, and Costco Shop Cards only (and automated Costco gas bars skip cash, taking Mastercard, Interac debit, and physical Shop Cards at the pump).",
+        "bullets": [
+          "Confirm your photo is clear on your physical or app membership card before arriving, or carry government photo ID so entrance staff do not hold up your run.",
+          "Keep a Mastercard or Interac debit card ready at Canadian warehouse tills and gas pumps; Visa works online at Costco.ca, where Visa holders can buy Shop Cards for in-warehouse use.",
+          "Plan around statutory closures: Costco Canada warehouses close on New Year's Day (January 1), so check warehouse hours online before driving across town on holidays."
+        ]
+      },
+      {
+        "heading": "Splitting Meat, Dairy, and Produce Between Costco and Discount Grocers",
+        "body": "With meat up 3% to 5% and vegetables up 2.5% to 4.5%, treating Costco as a one-stop grocery cart pads your bill without you noticing. Large club clamshells of spinach, avocados, or stone fruit often wind up partly composted in a two-person household, wiping out any bulk discount. A better 2027 split puts high-turnover staples—butter, cheese blocks, whole-bean coffee, olive oil, oats, and portioned chicken breasts or pork loin you freeze the same afternoon—inside your monthly Costco run, while keeping small-batch fresh greens and weekly loss-leader meat specials at No Frills, FreshCo, or Superstore.",
+        "bullets": [
+          "Divide and vacuum-seal or freezer-bag club meat packs into exact 500g or 1 kg weeknight portions the day you buy them so nothing freezer-burns by March.",
+          "Compare price per 100g on produce and dairy before loading a warehouse trolley: 2-for-1 discount grocer flyer specials regularly beat club prices on apples, peppers, and yogurt.",
+          "Review your annual Costco spend on your Executive renewal cheque against the $65 upgrade gap ($3,250/year break-even) so you never overpay for a 2% rebate threshold you rarely clear."
+        ]
+      }
+    ],
+    "takeaway": "Use the 2027 Food Price Report as a shopping filter rather than an excuse to panic-buy: lock in unit-price wins on freezer meat, cheese, and dry pantry staples at Costco Canada (using Mastercard, Interac, or Shop Cards), and keep perishable winter produce at local discount grocers.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 125,
     "date": "2026-12-31",
     "category": "Winter & Home",
