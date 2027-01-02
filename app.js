@@ -78,7 +78,7 @@ function buildImpactChartSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20270101v1");
+    const res = await fetch("data/posts.json?v=20270102v1");
     allPosts = await res.json();
     renderCategories();
     handleRoute();

@@ -1,5 +1,72 @@
 [
   {
+    "id": 127,
+    "date": "2027-01-02",
+    "category": "Finance & Taxes",
+    "title": "CRA Bare Trust Rules in 2027: Joint Bank Accounts, Co-Signed Mortgages, and the March 31 Deadline",
+    "slug": "cra-bare-trust-rules-2027-joint-accounts-march-31-deadline-127",
+    "readTime": "4 min read",
+    "excerpt": "After three straight years of CRA filing relief, finalized bare trust rules apply to the 2026 tax year with a March 31, 2027 T3 deadline. Check whether a parent-child joint bank account or co-signed mortgage qualifies for the $50,000, $250,000, or principal-residence exemptions before penalties kick in.",
+    "diagram1": {
+      "header": "FINANCE & TAXES | NOTE #127 PLAYBOOK",
+      "steps": [
+        "Audit Joint Titles",
+        "Test $50K / $250K",
+        "File T3 by Mar 31"
+      ]
+    },
+    "diagram2": {
+      "header": "KEY BENCHMARKS | NOTE #127",
+      "specs": [
+        {
+          "label": "2026 T3 Deadline",
+          "val": "March 31, 2027"
+        },
+        {
+          "label": "Family Asset Cap",
+          "val": "$250,000 Exempt"
+        },
+        {
+          "label": "Late Penalty",
+          "val": "$25/Day ($2,500 Max)"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Why Bare Trust Reporting Returns for the 2026 Tax Year",
+        "body": "Ottawa's three-year pause on bare trust filings is officially finished. After the Canada Revenue Agency waived bare trust T3 returns for 2023, 2024, and 2025, Bill C-15 received Royal Assent in March 2026 and locked in permanent reporting rules for taxation years ending on or after December 31, 2026—driving a wave of Canadian tax YouTube breakdowns and search queries heading into 2027. A bare trust exists whenever one person holds legal title to money or property strictly as a nominee for someone else who keeps full beneficial ownership, even without a formal written trust deed. Any non-exempt bare trust from 2026 now owes a T3 Trust Income Tax and Information Return plus Schedule 15 by March 31, 2027, whether the account earned taxable income or sat completely idle.",
+        "bullets": [
+          "Spouse-to-spouse joint chequing accounts where both partners deposit paycheques and spend freely are not bare trusts, because legal title and beneficial ownership match.",
+          "Convenience setups with an aging parent—such as adding an adult child onto a parent's bank or GIC account strictly to pay bills or avoid probate—count as bare trusts if the parent owns 100 per cent of the money.",
+          "Signing authority or Power of Attorney alone normally keeps you outside bare trust rules, since a POA manages funds without holding legal title."
+        ]
+      },
+      {
+        "heading": "Checking the $50,000, $250,000, and Principal-Residence Exemptions",
+        "body": "Before hiring a CPA to file a T3 return, run your account against the wider carve-outs Ottawa wrote into Bill C-15 to protect ordinary households. Any bare trust whose total fair market value stays at or below $50,000 CAD throughout all of 2026 is exempt. A second exemption raises the ceiling to $250,000 CAD when every trustee is an individual, every beneficiary is a related individual (parents, children, siblings, aunts, uncles, nieces, and nephews included), and the trust holds only cash, GICs, listed securities, government debt, or personal-use property. Parents who went on title solely to help an adult child qualify for a mortgage are also exempt when all legal owners are related individuals and the home qualifies as a principal residence for at least one owner.",
+        "bullets": [
+          "Check the peak 2026 balance, not December 31: a parent-child convenience GIC that hit $265,000 CAD in June before dropping to $210,000 in autumn misses the $250,000 cap.",
+          "Rental condos, vacant land, and family cottages placed in a child's name strictly for probate avoidance do not qualify for the $250,000 listed-trust cash and securities carve-out.",
+          "Informal 'in-trust-for' (ITF) investment accounts opened for children or grandchildren still require scrutiny if peak balances topped $50,000 or the account holds private-company shares."
+        ]
+      },
+      {
+        "heading": "Prepping Schedule 15 Records Before the March 31, 2027 Cutoff",
+        "body": "Leaving a reportable bare trust until late March invites avoidable CRA penalties of $25 per day (minimum $100, capped at $2,500 per return), plus steep gross-negligence penalties—the greater of $2,500 or 5 per cent of the trust's peak fair market value—if missed knowingly. Because first-time bare trusts also need a CRA Trust Account Number starting with the letter T before e-filing, waiting until the final week creates an instant bottleneck. Schedule 15 asks for the legal name, address, date of birth, country of tax residence, and Social Insurance Number (or Business Number) for every trustee, settlor, and beneficiary involved.",
+        "bullets": [
+          "Download monthly 2026 statements for any convenience joint account so you have hard proof on file if balances stayed under $50,000 or $250,000 all year.",
+          "If your CPA confirms a 2026 T3 and Schedule 15 are owed, gather SINs, birth dates, and current addresses for every family member on title before mid-February.",
+          "Review whether shifting an aging parent's joint convenience account to a documented Power of Attorney setup in 2027 cuts future estate friction and tax paperwork."
+        ]
+      }
+    ],
+    "takeaway": "Audit every joint bank account, GIC, ITF investment, and co-signed title before February: check peak 2026 balances against the $50,000 and $250,000 related-family exemptions, confirm principal-residence eligibility on co-signed homes, and give your CPA Schedule 15 IDs well ahead of March 31, 2027.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 126,
     "date": "2027-01-01",
     "category": "Costco & Groceries",
