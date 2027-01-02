@@ -107,13 +107,128 @@ function renderCategories() {
   });
 }
 
+const LAYOUT_LABELS = {
+  story_prose: "Essay",
+  versus_table: "VS Matrix",
+  big_stat_brief: "Key Numbers",
+  interactive_checklist: "Checklist",
+  sharp_qa: "Sharp Q&A",
+  myth_vs_reality: "Myth Check",
+  timeline_roadmap: "Timeline",
+  cost_breakdown: "Cost Ledger",
+  decision_tree: "Decision Rule",
+  mistake_autopsy: "Trap Alert",
+  field_dispatch: "Dispatch",
+  step_blueprint: "4-Step Plan",
+  case_study: "Case Study",
+  tool_stack: "Tool Stack",
+  rule_of_thumb: "Rule of Thumb",
+  pro_con_split: "Tradeoffs",
+  seasonal_calendar: "Seasonal Plan",
+  quick_audit: "Self-Audit",
+  deep_dive_chart: "Data Brief",
+  cheat_sheet: "Cheat Sheet",
+};
+
+function escHtml(s) {
+  return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function renderTagPills(tags) {
+  if (!tags || !tags.length) return "";
+  return `<div class="tag-row">${tags.map((t) => `<button type="button" class="tag-pill" data-tag="${escHtml(t)}">${escHtml(t)}</button>`).join("")}</div>`;
+}
+
+function renderCardVisual(post) {
+  if (post.photoUrl) {
+    return `<img src="${post.photoUrl}" alt="${escHtml(post.title)}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
+  }
+  const lt = post.layoutType || "field_dispatch";
+  const badge = LAYOUT_LABELS[lt] || "Field Note";
+  const ld = post.layoutData || {};
+  const items = ld.items || [];
+  if (["big_stat_brief", "cost_breakdown", "rule_of_thumb", "case_study", "quick_audit"].includes(lt) && ld.highlightStat) {
+    const r0 = items[0];
+    return `
+      <div class="card-preview-box">
+        <span class="card-preview-badge">${badge}</span>
+        <div>
+          <div class="card-preview-stat">${escHtml(ld.highlightStat)}</div>
+          <div class="card-preview-sub">${escHtml(ld.highlightLabel || post.category)}</div>
+        </div>
+        ${r0 ? `<div class="card-preview-row"><span>${escHtml(r0.label.slice(0, 34))}</span><span>${escHtml(r0.badge)}</span></div>` : ""}
+      </div>
+    `;
+  }
+  if (["versus_table", "myth_vs_reality", "sharp_qa", "interactive_checklist", "pro_con_split", "cheat_sheet", "decision_tree", "mistake_autopsy"].includes(lt) && items.length) {
+    const rows = items.slice(0, 3).map((it) => `<div class="card-preview-row"><span>${escHtml(it.label.slice(0, 32))}</span><span>${escHtml(it.badge.slice(0, 14))}</span></div>`).join("");
+    return `
+      <div class="card-preview-box">
+        <span class="card-preview-badge">${badge}</span>
+        <div class="card-preview-rows">${rows}</div>
+      </div>
+    `;
+  }
+  return `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildPrimaryDiagramSvg(post)}</div>`;
+}
+
+function renderLayoutModule(post) {
+  const lt = post.layoutType || "field_dispatch";
+  const ld = post.layoutData || {};
+  const items = ld.items || [];
+  const label = LAYOUT_LABELS[lt] || "Field Breakdown";
+  if (!items.length && !ld.highlightStat) return "";
+
+  if (lt === "big_stat_brief" || lt === "case_study") {
+    const tiles = [
+      ld.highlightStat ? `<div class="stat-tile"><strong>${escHtml(ld.highlightStat)}</strong><span>${escHtml(ld.highlightLabel || "Primary Metric")}</span></div>` : "",
+      ...items.slice(0, 3).map((it) => `<div class="stat-tile"><strong>${escHtml(it.badge)}</strong><span>${escHtml(it.label)}: ${escHtml(it.detail.slice(0, 72))}</span></div>`)
+    ].join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="stat-hero-strip">${tiles}</div></section>`;
+  }
+  if (lt === "versus_table" || lt === "cost_breakdown" || lt === "pro_con_split" || lt === "cheat_sheet" || lt === "quick_audit") {
+    const rows = items.map((it) => `<tr><td><strong>${escHtml(it.label)}</strong></td><td>${escHtml(it.detail)}</td><td><span class="vs-badge">${escHtml(it.badge)}</span></td></tr>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label} &bull; ${escHtml(ld.highlightStat || "")}</div><table class="vs-table"><thead><tr><th>Item</th><th>Breakdown</th><th>Verdict</th></tr></thead><tbody>${rows}</tbody></table></section>`;
+  }
+  if (lt === "interactive_checklist") {
+    const checks = items.map((it) => `<label class="checklist-item"><input type="checkbox" /><div><strong>${escHtml(it.label)}</strong> <span class="vs-badge">${escHtml(it.badge)}</span><div style="font-size:13px;color:#9ca3af;margin-top:3px;">${escHtml(it.detail)}</div></div></label>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">Interactive ${label}</div>${checks}</section>`;
+  }
+  if (lt === "sharp_qa" || lt === "decision_tree") {
+    const cards = items.map((it) => `<div class="qa-item"><div class="qa-q">${escHtml(it.label)} <span class="vs-badge">${escHtml(it.badge)}</span></div><div class="qa-a">${escHtml(it.detail)}</div></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="qa-list">${cards}</div></section>`;
+  }
+  if (lt === "myth_vs_reality") {
+    const cards = items.map((it) => `<div class="myth-card"><strong>Myth: ${escHtml(it.label)}</strong><div class="myth-real"><strong>${escHtml(it.badge)}:</strong> ${escHtml(it.detail)}</div></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="myth-grid">${cards}</div></section>`;
+  }
+  if (lt === "timeline_roadmap") {
+    const nodes = items.map((it) => `<div class="timeline-node"><span class="vs-badge">${escHtml(it.badge)}</span> <strong style="color:#fff;">${escHtml(it.label)}</strong><p style="margin:4px 0 0;font-size:14px;color:#cbd5e1;">${escHtml(it.detail)}</p></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="timeline-list">${nodes}</div></section>`;
+  }
+  if (lt === "mistake_autopsy") {
+    const traps = items.map((it) => `<div class="trap-card"><span class="vs-badge">${escHtml(it.badge)}</span> <strong style="color:#fff;">${escHtml(it.label)}</strong><div style="font-size:14px;color:#cbd5e1;margin-top:6px;">${escHtml(it.detail)}</div></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="trap-list">${traps}</div></section>`;
+  }
+  if (lt === "rule_of_thumb") {
+    const notes = items.slice(0, 3).map((it) => `<div class="qa-item"><div class="qa-q">${escHtml(it.label)}</div><div class="qa-a">${escHtml(it.detail)}</div></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="formula-box"><div class="formula-val">${escHtml(ld.highlightStat)}</div><div style="font-size:13px;color:#93c5fd;margin-top:6px;">${escHtml(ld.highlightLabel)}</div></div><div class="qa-list" style="margin-top:12px;">${notes}</div></section>`;
+  }
+  if (lt === "step_blueprint" || lt === "seasonal_calendar" || lt === "tool_stack") {
+    const cells = items.slice(0, 4).map((it) => `<div class="qa-item"><span class="vs-badge">${escHtml(it.badge)}</span><div class="qa-q" style="margin-top:6px;">${escHtml(it.label)}</div><div class="qa-a">${escHtml(it.detail)}</div></div>`).join("");
+    return `<section class="layout-module"><div class="layout-kicker">${label}</div><div class="step-grid-2x2">${cells}</div></section>`;
+  }
+  return "";
+}
+
 function postMatches(post, q) {
   if (!q) return true;
   if (
     post.title.toLowerCase().includes(q) ||
     post.excerpt.toLowerCase().includes(q) ||
     post.category.toLowerCase().includes(q) ||
-    (post.takeaway || "").toLowerCase().includes(q)
+    (post.takeaway || "").toLowerCase().includes(q) ||
+    (post.tags || []).some((t) => t.toLowerCase().includes(q))
   ) {
     return true;
   }
@@ -164,27 +279,35 @@ function renderList() {
   } else {
     postGrid.innerHTML = pageItems
       .map((post, idx) => {
-        const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-canada.jpg";
-        const visual =
-          post.cardVisual === "svg"
-            ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildPrimaryDiagramSvg(post)}</div>`
-            : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
+        const visual = renderCardVisual(post);
+        const badge = LAYOUT_LABELS[post.layoutType] || "Note";
         return `
-      <a class="card" href="posts/${post.slug}.html" style="animation-delay:${idx * 20}ms">
-        ${visual}
+      <div class="card" style="animation-delay:${idx * 20}ms">
+        <a href="posts/${post.slug}.html" style="text-decoration:none;color:inherit;display:block;">${visual}</a>
         <div class="card-body">
           <div class="card-meta">
-            <span class="card-cat">${post.category}</span>
+            <span class="card-cat">${post.category} &bull; ${badge}</span>
             <span>${post.date} &bull; ${post.readTime}</span>
           </div>
-          <h2>${post.title}</h2>
+          <a href="posts/${post.slug}.html" style="text-decoration:none;color:inherit;"><h2>${post.title}</h2></a>
           <p>${post.excerpt}</p>
-          <span class="card-link">Read note &rarr;</span>
+          ${renderTagPills(post.tags)}
+          <a class="card-link" href="posts/${post.slug}.html" style="text-decoration:none;">Read note &rarr;</a>
         </div>
-      </a>
+      </div>
     `;
       })
       .join("");
+    postGrid.querySelectorAll(".tag-pill").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        searchQuery = btn.dataset.tag || "";
+        searchInput.value = searchQuery;
+        currentPage = 1;
+        renderList();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
   }
 
   renderPagination(totalPages);
@@ -250,7 +373,15 @@ function renderReader(slug) {
     : "";
 
   const sections = post.sections || [];
+  const lt = post.layoutType || "field_dispatch";
+  const layoutMod = renderLayoutModule(post);
   let bodyHtml = photoFigure;
+  if (lt === "deep_dive_chart") bodyHtml += fig2;
+  if (["big_stat_brief", "rule_of_thumb", "versus_table", "interactive_checklist", "cheat_sheet"].includes(lt)) {
+    bodyHtml += layoutMod;
+  }
+  const proseClass = lt === "story_prose" ? "dropcap-prose" : "";
+  bodyHtml += `<div class="${proseClass}">`;
   sections.forEach((sec, idx) => {
     const bullets = (sec.bullets || []).map((b) => `<li>${b}</li>`).join("");
     bodyHtml += `
@@ -258,13 +389,25 @@ function renderReader(slug) {
       <p>${sec.body}</p>
       ${bullets ? `<ul>${bullets}</ul>` : ""}
     `;
-    if (idx === 0) bodyHtml += fig1;
-    if (idx === 1) bodyHtml += fig2;
+    if (idx === 0 && !["story_prose", "sharp_qa", "myth_vs_reality", "interactive_checklist"].includes(lt)) bodyHtml += fig1;
+    if (idx === 0 && ["sharp_qa", "myth_vs_reality", "timeline_roadmap", "mistake_autopsy", "step_blueprint", "seasonal_calendar", "tool_stack", "cost_breakdown", "decision_tree", "pro_con_split", "quick_audit", "case_study"].includes(lt)) {
+      bodyHtml += layoutMod;
+    }
+    if (idx === 1 && lt !== "deep_dive_chart" && lt !== "story_prose") bodyHtml += fig2;
   });
-  if (sections.length < 2) bodyHtml += fig2;
+  bodyHtml += `</div>`;
 
+  const tagsHtml = renderTagPills(post.tags);
   const takeaway = post.takeaway ? `<blockquote><strong>Field Takeaway:</strong> ${post.takeaway}</blockquote>` : "";
-  document.getElementById("readerBody").innerHTML = bodyHtml + takeaway;
+  document.getElementById("readerBody").innerHTML = bodyHtml + takeaway + tagsHtml;
+  document.getElementById("readerBody").querySelectorAll(".tag-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      searchQuery = btn.dataset.tag || "";
+      searchInput.value = searchQuery;
+      currentPage = 1;
+      window.location.hash = "#/";
+    });
+  });
 
   const prev = allPosts[index - 1];
   const next = allPosts[index + 1];
@@ -291,6 +434,14 @@ function handleRoute() {
   if (hash.startsWith("#/post/")) {
     const slug = hash.replace("#/post/", "");
     renderReader(slug);
+  } else if (hash.startsWith("#tag=")) {
+    const tag = decodeURIComponent(hash.replace("#tag=", ""));
+    searchQuery = tag.startsWith("#") ? tag : "#" + tag;
+    searchInput.value = searchQuery;
+    currentPage = 1;
+    readerView.classList.add("hidden");
+    listView.classList.remove("hidden");
+    renderList();
   } else {
     readerView.classList.add("hidden");
     listView.classList.remove("hidden");
