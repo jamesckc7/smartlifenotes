@@ -769,3 +769,24 @@ body {
   font-weight: 700;
   color: #60a5fa;
 }
+
+/* Distinct Category Color Themes */
+.theme-emerald { --cat-accent: #10b981; --cat-soft: rgba(16, 185, 129, 0.14); --cat-bg: linear-gradient(145deg, #071410 0%, #0c1f19 100%); }
+.theme-amber   { --cat-accent: #f59e0b; --cat-soft: rgba(245, 158, 11, 0.14); --cat-bg: linear-gradient(145deg, #161006 0%, #21180a 100%); }
+.theme-cyan    { --cat-accent: #06b6d4; --cat-soft: rgba(6, 182, 212, 0.14);  --cat-bg: linear-gradient(145deg, #061317 0%, #0a1d24 100%); }
+.theme-indigo  { --cat-accent: #818cf8; --cat-soft: rgba(129, 140, 248, 0.14); --cat-bg: linear-gradient(145deg, #0b0d1b 0%, #13162b 100%); }
+.theme-rose    { --cat-accent: #fb7185; --cat-soft: rgba(251, 113, 133, 0.14); --cat-bg: linear-gradient(145deg, #170a0e 0%, #231016 100%); }
+
+[class*="theme-"].card { border-top: 3px solid var(--cat-accent); }
+[class*="theme-"].card:hover { border-color: var(--cat-accent); }
+[class*="theme-"] .card-cat { color: var(--cat-accent); }
+[class*="theme-"] .card-preview-box { background: var(--cat-bg); }
+[class*="theme-"] .card-preview-badge { background: var(--cat-soft); color: var(--cat-accent); border-color: var(--cat-accent); }
+[class*="theme-"] .tag-pill { color: var(--cat-accent); background: var(--cat-soft); border-color: rgba(255,255,255,0.14); }
+[class*="theme-"] .tag-pill:hover { background: var(--cat-accent); color: #000000; border-color: var(--cat-accent); }
+[class*="theme-"] .layout-kicker { color: var(--cat-accent); }
+[class*="theme-"] .vs-badge { background: var(--cat-soft); color: var(--cat-accent); }
+[class*="theme-"] .timeline-list { border-left-color: var(--cat-accent); }
+[class*="theme-"] .timeline-node::before { background: var(--cat-accent); }
+[class*="theme-"] .formula-box { border-color: var(--cat-accent); }
+[class*="theme-"] .dropcap-prose p:first-of-type::first-letter { color: var(--cat-accent); }

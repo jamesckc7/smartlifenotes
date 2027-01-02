@@ -78,7 +78,7 @@ function buildImpactChartSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20270102v1");
+    const res = await fetch("data/posts.json?v=20270102v19");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -106,6 +106,15 @@ function renderCategories() {
     });
   });
 }
+
+const CATEGORY_THEMES = {
+  "Finance & Taxes": "theme-emerald",
+  "Costco & Groceries": "theme-amber",
+  "Car & Commute": "theme-cyan",
+  "Winter & Home": "theme-indigo",
+  "Travel & Everyday Hacks": "theme-rose",
+};
+function getThemeClass(cat) { return CATEGORY_THEMES[cat] || "theme-indigo"; }
 
 const LAYOUT_LABELS = {
   story_prose: "Essay",
@@ -256,8 +265,11 @@ function renderList() {
   if (currentPage === 1 && !searchQuery.trim() && filtered.length > 0) {
     const lead = filtered[0];
     gridPosts = filtered.slice(1);
+    const themeCls = getThemeClass(lead.category);
+    const leadImg = lead.photoUrl ? `<img src="${lead.photoUrl}" alt="${escHtml(lead.title)}" style="width:100%;max-height:260px;object-fit:cover;border-radius:4px;margin-bottom:14px;" />` : "";
     featuredSlot.innerHTML = `
-      <a class="featured-card" href="posts/${lead.slug}.html">
+      <a class="featured-card ${themeCls}" href="posts/${lead.slug}.html" style="border-top:3px solid var(--cat-accent);">
+        ${leadImg}
         <span class="featured-tag">Featured Note &bull; ${lead.category} &bull; ${lead.date}</span>
         <h2>${lead.title}</h2>
         <p>${lead.excerpt}</p>
@@ -281,8 +293,9 @@ function renderList() {
       .map((post, idx) => {
         const visual = renderCardVisual(post);
         const badge = LAYOUT_LABELS[post.layoutType] || "Note";
+        const themeCls = getThemeClass(post.category);
         return `
-      <div class="card" style="animation-delay:${idx * 20}ms">
+      <div class="card ${themeCls}" style="animation-delay:${idx * 20}ms">
         <a href="posts/${post.slug}.html" style="text-decoration:none;color:inherit;display:block;">${visual}</a>
         <div class="card-body">
           <div class="card-meta">
@@ -399,7 +412,9 @@ function renderReader(slug) {
 
   const tagsHtml = renderTagPills(post.tags);
   const takeaway = post.takeaway ? `<blockquote><strong>Field Takeaway:</strong> ${post.takeaway}</blockquote>` : "";
-  document.getElementById("readerBody").innerHTML = bodyHtml + takeaway + tagsHtml;
+  const readerEl = document.getElementById("readerBody");
+  readerEl.className = `reader-body ${getThemeClass(post.category)}`;
+  readerEl.innerHTML = bodyHtml + takeaway + tagsHtml;
   document.getElementById("readerBody").querySelectorAll(".tag-pill").forEach((btn) => {
     btn.addEventListener("click", () => {
       searchQuery = btn.dataset.tag || "";
